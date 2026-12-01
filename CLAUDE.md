@@ -15,6 +15,14 @@
 - Not hands-on (Rishal, 1 Dec 2026): the presenter builds the report live in Power BI Desktop; the audience
   joins the page's activities and the "🗳️ Predict" votes (vote first, then the presenter clicks to check).
   The click-by-click steps stay on the pages so students can rebuild it at home.
+- Power BI playground (Rishal, 1 Dec 2026: "interactive, try it without installing"): lessons/playground.html +
+  assets/playground.js/.css. A small Power BI: Get data dialog, Power Query (Remove Blank Rows, Remove Duplicates,
+  Trim, Capitalize Each Word, Custom Column, Remove Column; Applied steps with ✕; ▾ shows a column's values),
+  Close & Apply, DAX measures (SUM, AVERAGE, MIN, MAX, COUNT, DISTINCTCOUNT, COUNTROWS, SUMX, AVERAGEX, DIVIDE,
+  ROUND, ABS; [Measure] refs), visuals (card, bar, line, table, slicer) with field wells, click or drag, and
+  cross-filtering. 14 tasks tick themselves off. State in localStorage "power-bi-playground".
+  Linked from the "Your turn" page after the demo, the home page and the last page. Test the whole task list
+  in a browser after any change (all 14 should tick, Total Sales 309.81K, Campus → 97.17K / 64.38%).
 - Data: data/corner_cafe_sales.csv (fictional café, 3 outlets, Jan–Jun 2026; messy on purpose: 12 outlet spellings,
   9 blank rows, 12 repeated orders) and assets/data.js (the clean rows, for the activities). Both are made by
   make_data.py (kept outside this repo, seed 7). Every number quoted on a page must match the data:
