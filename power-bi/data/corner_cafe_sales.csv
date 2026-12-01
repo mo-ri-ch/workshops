@@ -1,0 +1,1895 @@
+OrderID,Date,Outlet,Category,Item,Qty,UnitPrice,UnitCost,Payment
+1001,2026-01-01,Campus,Coffee,Cold Coffee,2,160,55,UPI
+1002,2026-01-01,Campus,Coffee,Cold Coffee,2,160,55,UPI
+1003,2026-01-01,Campus,Snacks,Fries,2,110,40,UPI
+1004,2026-01-01,campus,Snacks,Veg Puff,2,35,15,UPI
+1005,2026-01-01,City Centre,Snacks,Sandwich,2,120,50,UPI
+1006,2026-01-01,City Centre,Desserts,Cheesecake,1,180,80,Cash
+1007,2026-01-01,Station,Tea,Masala Chai,4,40,12,UPI
+1008,2026-01-01,Station,Tea,Masala Chai,4,40,12,UPI
+1009,2026-01-01,Station,Snacks,Veg Puff,4,35,15,Card
+1010,2026-01-01,Station ,Tea,Masala Chai,2,40,12,UPI
+1011,2026-01-02,Campus,Coffee,Cold Coffee,1,160,55,Card
+1012,2026-01-02,Campus,Coffee,Cold Coffee,2,160,55,UPI
+1013,2026-01-02,Campus,Desserts,Brownie,1,90,35,Cash
+1014,2026-01-02,Campus,Desserts,Ice Cream,1,80,30,UPI
+1015,2026-01-02,Campus,Desserts,Brownie,2,90,35,UPI
+1016,2026-01-02,CITY CENTRE,Coffee,Cappuccino,2,140,45,UPI
+1017,2026-01-02,City Centre,Tea,Iced Tea,1,120,35,Cash
+1018,2026-01-02,City Centre,Desserts,Cheesecake,2,180,80,Cash
+1019,2026-01-02,Station,Coffee,Cappuccino,1,140,45,Card
+1020,2026-01-02,Station,Snacks,Veg Puff,3,35,15,UPI
+1021,2026-01-02,Station,Tea,Masala Chai,2,40,12,UPI
+1022,2026-01-02,Station,Snacks,Sandwich,1,120,50,UPI
+1023,2026-01-03,Campus,Snacks,Fries,2,110,40,Card
+1024,2026-01-03,Campus,Snacks,Fries,3,110,40,Card
+1025,2026-01-03,Campus,Snacks,Fries,2,110,40,UPI
+1026,2026-01-03,Campus,Coffee,Cold Coffee,2,160,55,Card
+1027,2026-01-03,campus,Coffee,Cold Coffee,1,160,55,UPI
+1028,2026-01-03,City Centre,Snacks,Sandwich,1,120,50,UPI
+1029,2026-01-03,City Centre,Tea,Lemon Tea,4,50,15,Cash
+1030,2026-01-03,City Centre,Tea,Lemon Tea,2,50,15,UPI
+1031,2026-01-03,City Centre,Desserts,Ice Cream,1,80,30,Cash
+1032,2026-01-03,City Centre,Desserts,Brownie,2,90,35,Card
+1033,2026-01-03,Station ,Tea,Masala Chai,2,40,12,Card
+1034,2026-01-03,Station,Snacks,Sandwich,3,120,50,UPI
+1035,2026-01-03,Station,Tea,Masala Chai,2,40,12,Cash
+1036,2026-01-04,Campus,Tea,Masala Chai,2,40,12,Card
+1037,2026-01-04,Campus,Desserts,Ice Cream,1,80,30,UPI
+1038,2026-01-04,Campus,Tea,Masala Chai,2,40,12,UPI
+1039,2026-01-04,CAMPUS,Desserts,Brownie,1,90,35,Card
+1040,2026-01-04,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1041,2026-01-04,City Centre,Desserts,Ice Cream,1,80,30,Card
+1041,2026-01-04,City Centre,Desserts,Ice Cream,1,80,30,Card
+1042,2026-01-04,City Centre,Snacks,Sandwich,2,120,50,UPI
+1043,2026-01-04,City Centre,Coffee,Cappuccino,2,140,45,Card
+1044,2026-01-04,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+1045,2026-01-04,Station,Snacks,Veg Puff,2,35,15,Card
+1046,2026-01-04,Station,Tea,Lemon Tea,3,50,15,UPI
+1047,2026-01-04,Station,Tea,Masala Chai,1,40,12,UPI
+1048,2026-01-04,Station,Tea,Masala Chai,2,40,12,UPI
+1049,2026-01-05,Campus,Tea,Masala Chai,4,40,12,UPI
+1050,2026-01-05,campus,Snacks,Fries,1,110,40,UPI
+1051,2026-01-05,Campus,Coffee,Cold Coffee,2,160,55,Cash
+1052,2026-01-05,City Centre,Tea,Iced Tea,2,120,35,UPI
+1053,2026-01-05,City Centre,Coffee,Cappuccino,3,140,45,Cash
+1054,2026-01-05,City Centre,Tea,Iced Tea,3,120,35,UPI
+1055,2026-01-05,Station,Coffee,Cappuccino,3,140,45,Cash
+1056,2026-01-05,Station ,Tea,Lemon Tea,3,50,15,Card
+1057,2026-01-05,Station,Tea,Lemon Tea,1,50,15,Card
+1058,2026-01-05,Station,Coffee,Espresso,2,100,30,UPI
+1059,2026-01-06,Campus,Coffee,Cold Coffee,1,160,55,Card
+1060,2026-01-06,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1061,2026-01-06,Campus,Desserts,Brownie,1,90,35,UPI
+1062,2026-01-06,CITY CENTRE,Tea,Iced Tea,1,120,35,Cash
+1063,2026-01-06,City Centre,Coffee,Cappuccino,1,140,45,Cash
+1064,2026-01-06,Station,Tea,Masala Chai,2,40,12,Cash
+1065,2026-01-06,Station,Tea,Lemon Tea,2,50,15,UPI
+1066,2026-01-06,Station,Tea,Lemon Tea,4,50,15,UPI
+1067,2026-01-07,Campus,Coffee,Cold Coffee,1,160,55,Card
+1068,2026-01-07,Campus,Tea,Masala Chai,3,40,12,Card
+1069,2026-01-07,Campus,Snacks,Fries,1,110,40,UPI
+1070,2026-01-07,Campus,Coffee,Cold Coffee,3,160,55,UPI
+1071,2026-01-07,City Centre,Desserts,Cheesecake,2,180,80,UPI
+1072,2026-01-07,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+1073,2026-01-07,city centre,Coffee,Cold Coffee,1,160,55,UPI
+1074,2026-01-07,City Centre,Desserts,Ice Cream,2,80,30,UPI
+1075,2026-01-07,Station,Tea,Masala Chai,1,40,12,UPI
+1076,2026-01-07,Station,Snacks,Veg Puff,2,35,15,UPI
+1077,2026-01-07,Station,Tea,Lemon Tea,2,50,15,Cash
+1078,2026-01-07,Station,Snacks,Veg Puff,4,35,15,UPI
+1079,2026-01-07,Station ,Coffee,Espresso,1,100,30,Cash
+1080,2026-01-08,Campus,Snacks,Sandwich,1,120,50,Card
+1081,2026-01-08,Campus,Coffee,Cappuccino,1,140,45,UPI
+1082,2026-01-08,Campus,Snacks,Veg Puff,3,35,15,UPI
+1083,2026-01-08,City Centre,Coffee,Cappuccino,1,140,45,UPI
+1084,2026-01-08,City Centre,Desserts,Brownie,1,90,35,UPI
+1085,2026-01-08,CITY CENTRE,Desserts,Ice Cream,2,80,30,UPI
+1086,2026-01-08,City Centre,Desserts,Brownie,3,90,35,UPI
+1087,2026-01-08,Station,Tea,Masala Chai,2,40,12,UPI
+1088,2026-01-08,Station,Tea,Masala Chai,3,40,12,UPI
+1089,2026-01-08,Station,Tea,Lemon Tea,2,50,15,Card
+1090,2026-01-08,Station,Snacks,Veg Puff,4,35,15,UPI
+1091,2026-01-09,Campus,Desserts,Ice Cream,1,80,30,UPI
+1092,2026-01-09,Campus,Desserts,Ice Cream,1,80,30,Card
+1093,2026-01-09,Campus,Snacks,Sandwich,3,120,50,UPI
+1094,2026-01-09,Campus,Tea,Masala Chai,2,40,12,Card
+1095,2026-01-09,City Centre,Snacks,Sandwich,1,120,50,Card
+1096,2026-01-09,city centre,Desserts,Brownie,2,90,35,UPI
+1097,2026-01-09,City Centre,Desserts,Ice Cream,1,80,30,UPI
+1098,2026-01-09,City Centre,Coffee,Cappuccino,1,140,45,UPI
+1099,2026-01-09,Station,Snacks,Veg Puff,2,35,15,Cash
+1100,2026-01-09,Station,Snacks,Veg Puff,3,35,15,UPI
+1101,2026-01-09,Station,Tea,Masala Chai,4,40,12,Cash
+,,,,,,,,
+1102,2026-01-09,Station ,Tea,Masala Chai,1,40,12,UPI
+1103,2026-01-09,Station,Coffee,Cappuccino,3,140,45,UPI
+1104,2026-01-10,Campus,Coffee,Cappuccino,1,140,45,Card
+1105,2026-01-10,Campus,Snacks,Fries,1,110,40,UPI
+1106,2026-01-10,Campus,Snacks,Fries,1,110,40,UPI
+1107,2026-01-10,Campus,Snacks,Veg Puff,2,35,15,Cash
+1108,2026-01-10,CAMPUS,Snacks,Fries,1,110,40,Cash
+1109,2026-01-10,City Centre,Coffee,Cappuccino,1,140,45,UPI
+1110,2026-01-10,City Centre,Desserts,Brownie,3,90,35,Cash
+1111,2026-01-10,City Centre,Coffee,Cold Coffee,2,160,55,Cash
+1112,2026-01-10,City Centre,Coffee,Cappuccino,2,140,45,UPI
+1113,2026-01-10,City Centre,Coffee,Cold Coffee,2,160,55,UPI
+1114,2026-01-10,Station,Coffee,Cappuccino,1,140,45,Cash
+1115,2026-01-10,Station,Tea,Masala Chai,2,40,12,UPI
+1116,2026-01-10,Station,Tea,Masala Chai,3,40,12,Cash
+1117,2026-01-10,Station,Snacks,Sandwich,1,120,50,Cash
+1118,2026-01-11,Campus,Snacks,Fries,3,110,40,Cash
+1119,2026-01-11,campus,Snacks,Veg Puff,4,35,15,Card
+1120,2026-01-11,Campus,Snacks,Sandwich,1,120,50,Cash
+1121,2026-01-11,City Centre,Desserts,Cheesecake,1,180,80,UPI
+1122,2026-01-11,City Centre,Coffee,Cappuccino,1,140,45,Cash
+1123,2026-01-11,City Centre,Desserts,Brownie,2,90,35,UPI
+1124,2026-01-11,City Centre,Tea,Lemon Tea,1,50,15,Card
+1125,2026-01-11,Station ,Snacks,Veg Puff,4,35,15,Cash
+1126,2026-01-11,Station,Snacks,Veg Puff,2,35,15,UPI
+1127,2026-01-11,Station,Snacks,Veg Puff,4,35,15,Cash
+1128,2026-01-11,Station,Coffee,Cappuccino,2,140,45,Cash
+1129,2026-01-12,Campus,Coffee,Cappuccino,2,140,45,UPI
+1130,2026-01-12,Campus,Snacks,Veg Puff,2,35,15,Card
+1131,2026-01-12,CAMPUS,Coffee,Cold Coffee,2,160,55,UPI
+1132,2026-01-12,City Centre,Desserts,Brownie,1,90,35,UPI
+1133,2026-01-12,City Centre,Coffee,Espresso,1,100,30,Card
+1134,2026-01-12,City Centre,Coffee,Cappuccino,1,140,45,UPI
+1135,2026-01-12,Station,Coffee,Cappuccino,1,140,45,UPI
+1136,2026-01-12,Station,Tea,Masala Chai,2,40,12,UPI
+1137,2026-01-12,Station,Snacks,Veg Puff,2,35,15,UPI
+1138,2026-01-13,Campus,Tea,Masala Chai,2,40,12,UPI
+1139,2026-01-13,Campus,Coffee,Cold Coffee,3,160,55,Card
+1140,2026-01-13,Campus,Snacks,Veg Puff,3,35,15,UPI
+1141,2026-01-13,Campus,Tea,Masala Chai,2,40,12,UPI
+1142,2026-01-13,city centre,Coffee,Cappuccino,3,140,45,UPI
+1143,2026-01-13,City Centre,Coffee,Cappuccino,1,140,45,Cash
+1144,2026-01-13,City Centre,Desserts,Brownie,2,90,35,UPI
+1145,2026-01-13,Station,Tea,Lemon Tea,4,50,15,Cash
+1146,2026-01-13,Station,Tea,Masala Chai,4,40,12,UPI
+1147,2026-01-13,Station,Tea,Masala Chai,2,40,12,UPI
+1148,2026-01-13,Station ,Tea,Masala Chai,2,40,12,UPI
+1149,2026-01-14,Campus,Snacks,Sandwich,1,120,50,UPI
+1150,2026-01-14,Campus,Snacks,Sandwich,1,120,50,Card
+1151,2026-01-14,Campus,Desserts,Ice Cream,1,80,30,Card
+1152,2026-01-14,City Centre,Coffee,Cold Coffee,2,160,55,Cash
+1153,2026-01-14,City Centre,Desserts,Brownie,3,90,35,UPI
+1154,2026-01-14,STATION,Tea,Masala Chai,1,40,12,UPI
+1155,2026-01-14,Station,Tea,Lemon Tea,1,50,15,UPI
+1156,2026-01-14,Station,Tea,Masala Chai,1,40,12,UPI
+1157,2026-01-15,Campus,Desserts,Brownie,1,90,35,UPI
+1158,2026-01-15,Campus,Snacks,Fries,1,110,40,Card
+1159,2026-01-15,Campus,Coffee,Cold Coffee,1,160,55,Cash
+1160,2026-01-15,City Centre,Desserts,Cheesecake,2,180,80,UPI
+1161,2026-01-15,City Centre,Coffee,Cappuccino,2,140,45,UPI
+1162,2026-01-15,City Centre,Coffee,Cappuccino,1,140,45,UPI
+1163,2026-01-15,Station,Tea,Masala Chai,2,40,12,UPI
+1164,2026-01-15,Station,Coffee,Espresso,1,100,30,Cash
+1165,2026-01-15,station,Coffee,Cappuccino,1,140,45,UPI
+1166,2026-01-16,Campus,Snacks,Veg Puff,2,35,15,UPI
+1167,2026-01-16,Campus,Snacks,Fries,1,110,40,UPI
+1168,2026-01-16,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1169,2026-01-16,Campus,Coffee,Cappuccino,2,140,45,Cash
+1170,2026-01-16,City Centre,Coffee,Cold Coffee,2,160,55,UPI
+1171,2026-01-16,City Centre ,Desserts,Brownie,1,90,35,Card
+1172,2026-01-16,Station,Snacks,Veg Puff,4,35,15,Card
+1173,2026-01-16,Station,Snacks,Veg Puff,2,35,15,UPI
+1174,2026-01-16,Station,Tea,Masala Chai,2,40,12,UPI
+1175,2026-01-16,Station,Snacks,Sandwich,3,120,50,UPI
+1176,2026-01-16,Station,Tea,Lemon Tea,2,50,15,UPI
+1177,2026-01-17,CAMPUS,Coffee,Cold Coffee,1,160,55,UPI
+1178,2026-01-17,Campus,Tea,Masala Chai,2,40,12,UPI
+1179,2026-01-17,Campus,Coffee,Cold Coffee,3,160,55,Card
+1180,2026-01-17,City Centre,Coffee,Espresso,1,100,30,Cash
+1181,2026-01-17,City Centre,Desserts,Cheesecake,3,180,80,UPI
+1182,2026-01-17,City Centre,Coffee,Cappuccino,2,140,45,UPI
+1183,2026-01-17,City Centre,Coffee,Cappuccino,1,140,45,Card
+1184,2026-01-17,City Centre,Coffee,Cappuccino,1,140,45,UPI
+1185,2026-01-17,City Centre,Snacks,Sandwich,2,120,50,UPI
+1186,2026-01-17,Station,Tea,Masala Chai,2,40,12,UPI
+1187,2026-01-17,Station,Tea,Lemon Tea,2,50,15,UPI
+1188,2026-01-17,station,Tea,Lemon Tea,3,50,15,UPI
+1189,2026-01-18,Campus,Snacks,Fries,2,110,40,UPI
+1190,2026-01-18,Campus,Snacks,Fries,2,110,40,UPI
+1191,2026-01-18,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1192,2026-01-18,Campus,Coffee,Cold Coffee,2,160,55,Cash
+1193,2026-01-18,City Centre,Snacks,Sandwich,1,120,50,UPI
+1194,2026-01-18,City Centre ,Desserts,Cheesecake,3,180,80,UPI
+1195,2026-01-18,City Centre,Coffee,Cappuccino,2,140,45,Cash
+1196,2026-01-18,City Centre,Tea,Lemon Tea,2,50,15,Cash
+1197,2026-01-18,Station,Coffee,Cappuccino,1,140,45,Card
+1198,2026-01-18,Station,Tea,Masala Chai,2,40,12,Cash
+1198,2026-01-18,Station,Tea,Masala Chai,2,40,12,Cash
+1199,2026-01-18,Station,Coffee,Espresso,1,100,30,UPI
+1200,2026-01-18,STATION,Snacks,Sandwich,2,120,50,Card
+1201,2026-01-19,Campus,Coffee,Cappuccino,2,140,45,UPI
+1202,2026-01-19,Campus,Snacks,Veg Puff,4,35,15,Cash
+1203,2026-01-19,Campus,Snacks,Sandwich,1,120,50,Cash
+1204,2026-01-19,Campus,Snacks,Sandwich,3,120,50,UPI
+1205,2026-01-19,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1206,2026-01-19,City Centre,Coffee,Espresso,1,100,30,UPI
+1207,2026-01-19,City Centre,Snacks,Sandwich,2,120,50,Cash
+1208,2026-01-19,Station,Coffee,Espresso,1,100,30,Cash
+1209,2026-01-19,Station,Coffee,Espresso,1,100,30,Card
+1210,2026-01-19,Station,Tea,Masala Chai,1,40,12,Card
+1211,2026-01-20,campus,Coffee,Cappuccino,2,140,45,Cash
+1212,2026-01-20,Campus,Coffee,Cold Coffee,3,160,55,Cash
+1213,2026-01-20,Campus,Coffee,Cold Coffee,3,160,55,Card
+1214,2026-01-20,City Centre,Tea,Lemon Tea,1,50,15,UPI
+1215,2026-01-20,City Centre,Desserts,Cheesecake,3,180,80,UPI
+1216,2026-01-20,City Centre,Desserts,Cheesecake,3,180,80,Card
+1217,2026-01-20,Station ,Tea,Lemon Tea,1,50,15,Card
+1218,2026-01-20,Station,Coffee,Espresso,1,100,30,UPI
+1219,2026-01-20,Station,Snacks,Veg Puff,2,35,15,UPI
+1220,2026-01-20,Station,Snacks,Veg Puff,2,35,15,UPI
+1221,2026-01-21,Campus,Desserts,Ice Cream,3,80,30,UPI
+1222,2026-01-21,Campus,Desserts,Brownie,2,90,35,UPI
+1223,2026-01-21,CAMPUS,Coffee,Cold Coffee,2,160,55,UPI
+1224,2026-01-21,Campus,Tea,Masala Chai,2,40,12,UPI
+1225,2026-01-21,City Centre,Desserts,Cheesecake,3,180,80,Card
+1226,2026-01-21,City Centre,Desserts,Cheesecake,3,180,80,Cash
+1227,2026-01-21,City Centre,Desserts,Cheesecake,2,180,80,Card
+1228,2026-01-21,City Centre,Desserts,Brownie,1,90,35,Cash
+1229,2026-01-21,Station,Tea,Masala Chai,1,40,12,Card
+1230,2026-01-21,Station,Tea,Masala Chai,2,40,12,Card
+1231,2026-01-21,Station,Tea,Masala Chai,4,40,12,Card
+1232,2026-01-22,Campus,Tea,Masala Chai,2,40,12,UPI
+1233,2026-01-22,Campus,Coffee,Cold Coffee,2,160,55,UPI
+1234,2026-01-22,campus,Coffee,Cold Coffee,3,160,55,Cash
+1235,2026-01-22,Campus,Snacks,Fries,1,110,40,UPI
+1236,2026-01-22,City Centre,Coffee,Espresso,2,100,30,UPI
+1237,2026-01-22,City Centre,Coffee,Cappuccino,3,140,45,UPI
+1238,2026-01-22,City Centre,Desserts,Cheesecake,2,180,80,Card
+1239,2026-01-22,City Centre,Snacks,Sandwich,1,120,50,UPI
+1240,2026-01-22,Station ,Snacks,Veg Puff,3,35,15,Card
+1241,2026-01-22,Station,Tea,Masala Chai,2,40,12,Card
+1242,2026-01-22,Station,Tea,Lemon Tea,3,50,15,UPI
+1243,2026-01-23,Campus,Snacks,Fries,1,110,40,UPI
+1244,2026-01-23,Campus,Snacks,Sandwich,1,120,50,Card
+1245,2026-01-23,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1246,2026-01-23,CITY CENTRE,Desserts,Cheesecake,1,180,80,UPI
+1247,2026-01-23,City Centre,Coffee,Cappuccino,2,140,45,Card
+1248,2026-01-23,City Centre,Tea,Iced Tea,1,120,35,UPI
+1249,2026-01-23,City Centre,Snacks,Sandwich,1,120,50,UPI
+1250,2026-01-23,Station,Tea,Masala Chai,1,40,12,UPI
+1251,2026-01-23,Station,Coffee,Espresso,1,100,30,UPI
+1252,2026-01-23,Station,Tea,Masala Chai,3,40,12,Cash
+1253,2026-01-23,Station,Tea,Lemon Tea,2,50,15,UPI
+1254,2026-01-24,Campus,Coffee,Cold Coffee,3,160,55,Card
+1255,2026-01-24,Campus,Snacks,Veg Puff,4,35,15,UPI
+1256,2026-01-24,Campus,Coffee,Cappuccino,1,140,45,UPI
+1257,2026-01-24,campus,Coffee,Cappuccino,2,140,45,Card
+1258,2026-01-24,City Centre,Tea,Lemon Tea,2,50,15,UPI
+1259,2026-01-24,City Centre,Desserts,Brownie,1,90,35,Cash
+1260,2026-01-24,City Centre,Coffee,Cappuccino,1,140,45,Card
+1261,2026-01-24,City Centre,Snacks,Sandwich,1,120,50,UPI
+1262,2026-01-24,City Centre,Desserts,Cheesecake,1,180,80,UPI
+1263,2026-01-24,City Centre ,Snacks,Sandwich,3,120,50,UPI
+1264,2026-01-24,Station,Snacks,Veg Puff,4,35,15,Card
+1265,2026-01-24,Station,Tea,Masala Chai,2,40,12,UPI
+1266,2026-01-24,Station,Tea,Masala Chai,2,40,12,Cash
+1267,2026-01-24,Station,Coffee,Cappuccino,2,140,45,Cash
+1268,2026-01-25,Campus,Tea,Masala Chai,2,40,12,Card
+1269,2026-01-25,CAMPUS,Tea,Masala Chai,2,40,12,Cash
+1270,2026-01-25,Campus,Snacks,Fries,1,110,40,UPI
+1271,2026-01-25,City Centre,Snacks,Sandwich,2,120,50,UPI
+1272,2026-01-25,City Centre,Snacks,Sandwich,1,120,50,UPI
+1273,2026-01-25,City Centre,Desserts,Cheesecake,2,180,80,UPI
+1274,2026-01-25,City Centre,Coffee,Cappuccino,3,140,45,Card
+1275,2026-01-25,Station,Tea,Lemon Tea,4,50,15,UPI
+1276,2026-01-25,Station,Tea,Lemon Tea,2,50,15,UPI
+1277,2026-01-25,Station,Coffee,Cappuccino,1,140,45,Card
+1278,2026-01-25,Station,Tea,Masala Chai,4,40,12,UPI
+1279,2026-01-26,Campus,Desserts,Ice Cream,2,80,30,Cash
+1280,2026-01-26,campus,Desserts,Ice Cream,1,80,30,UPI
+1281,2026-01-26,Campus,Snacks,Fries,1,110,40,Card
+1282,2026-01-26,City Centre,Coffee,Espresso,2,100,30,Card
+1283,2026-01-26,City Centre,Desserts,Cheesecake,1,180,80,UPI
+1284,2026-01-26,City Centre,Coffee,Cappuccino,2,140,45,Card
+1285,2026-01-26,Station,Snacks,Veg Puff,1,35,15,UPI
+1286,2026-01-26,Station ,Tea,Lemon Tea,4,50,15,Card
+1287,2026-01-26,Station,Snacks,Veg Puff,2,35,15,UPI
+1288,2026-01-26,Station,Tea,Masala Chai,2,40,12,UPI
+1289,2026-01-26,Station,Snacks,Veg Puff,1,35,15,Card
+1290,2026-01-27,Campus,Snacks,Veg Puff,1,35,15,UPI
+1291,2026-01-27,Campus,Snacks,Sandwich,1,120,50,UPI
+1292,2026-01-27,CAMPUS,Desserts,Brownie,1,90,35,UPI
+1293,2026-01-27,City Centre,Coffee,Espresso,1,100,30,Cash
+1294,2026-01-27,City Centre,Coffee,Espresso,2,100,30,UPI
+1295,2026-01-27,Station,Tea,Masala Chai,2,40,12,Cash
+1296,2026-01-27,Station,Snacks,Veg Puff,2,35,15,Card
+1297,2026-01-27,Station,Tea,Masala Chai,2,40,12,Cash
+1298,2026-01-28,Campus,Coffee,Cold Coffee,2,160,55,UPI
+1299,2026-01-28,Campus,Tea,Masala Chai,2,40,12,UPI
+1300,2026-01-28,Campus,Desserts,Ice Cream,1,80,30,Card
+1301,2026-01-28,City Centre,Desserts,Cheesecake,2,180,80,UPI
+1302,2026-01-28,City Centre,Coffee,Cappuccino,2,140,45,UPI
+1303,2026-01-28,city centre,Coffee,Cappuccino,1,140,45,UPI
+1304,2026-01-28,City Centre,Desserts,Brownie,3,90,35,Card
+1305,2026-01-28,Station,Tea,Masala Chai,2,40,12,Card
+1306,2026-01-28,Station,Tea,Lemon Tea,2,50,15,Card
+1307,2026-01-28,Station,Tea,Masala Chai,2,40,12,Card
+1308,2026-01-29,Campus,Desserts,Ice Cream,2,80,30,UPI
+1309,2026-01-29,Campus ,Coffee,Cold Coffee,1,160,55,Cash
+1310,2026-01-29,Campus,Coffee,Cold Coffee,1,160,55,Card
+1311,2026-01-29,Campus,Snacks,Fries,1,110,40,UPI
+1312,2026-01-29,City Centre,Desserts,Brownie,1,90,35,UPI
+,,,,,,,,
+1313,2026-01-29,City Centre,Tea,Lemon Tea,2,50,15,UPI
+1314,2026-01-29,Station,Snacks,Veg Puff,4,35,15,UPI
+1315,2026-01-29,STATION,Tea,Masala Chai,3,40,12,Card
+1316,2026-01-29,Station,Coffee,Espresso,1,100,30,Cash
+1317,2026-01-29,Station,Tea,Masala Chai,3,40,12,UPI
+1318,2026-01-29,Station,Tea,Masala Chai,1,40,12,Cash
+1319,2026-01-30,Campus,Tea,Masala Chai,1,40,12,UPI
+1320,2026-01-30,Campus,Coffee,Cold Coffee,2,160,55,Card
+1321,2026-01-30,Campus,Coffee,Cappuccino,1,140,45,UPI
+1322,2026-01-30,City Centre,Coffee,Cappuccino,1,140,45,UPI
+1323,2026-01-30,City Centre,Coffee,Cappuccino,3,140,45,Cash
+1324,2026-01-30,Station,Snacks,Veg Puff,1,35,15,UPI
+1325,2026-01-30,Station,Coffee,Espresso,3,100,30,Card
+1326,2026-01-30,station,Tea,Lemon Tea,2,50,15,Card
+1327,2026-01-30,Station,Tea,Masala Chai,1,40,12,UPI
+1328,2026-01-30,Station,Tea,Masala Chai,2,40,12,UPI
+1329,2026-01-31,Campus,Tea,Masala Chai,1,40,12,Cash
+1330,2026-01-31,Campus,Snacks,Sandwich,1,120,50,Card
+1331,2026-01-31,Campus,Snacks,Fries,1,110,40,Card
+1332,2026-01-31,Campus ,Coffee,Cold Coffee,1,160,55,Card
+1333,2026-01-31,City Centre,Snacks,Sandwich,2,120,50,Card
+1334,2026-01-31,City Centre,Desserts,Cheesecake,1,180,80,UPI
+1335,2026-01-31,City Centre,Desserts,Ice Cream,2,80,30,UPI
+1336,2026-01-31,City Centre,Coffee,Espresso,2,100,30,UPI
+1337,2026-01-31,Station,Coffee,Cappuccino,2,140,45,UPI
+1338,2026-01-31,STATION,Tea,Lemon Tea,1,50,15,Card
+1339,2026-01-31,Station,Tea,Masala Chai,1,40,12,UPI
+1340,2026-01-31,Station,Tea,Masala Chai,1,40,12,Cash
+1341,2026-01-31,Station,Tea,Lemon Tea,2,50,15,UPI
+1342,2026-02-01,Campus,Desserts,Brownie,1,90,35,UPI
+1343,2026-02-01,Campus,Coffee,Cappuccino,3,140,45,UPI
+1344,2026-02-01,Campus,Snacks,Fries,1,110,40,UPI
+1345,2026-02-01,Campus,Coffee,Cappuccino,2,140,45,UPI
+1346,2026-02-01,City Centre,Desserts,Cheesecake,1,180,80,Card
+1347,2026-02-01,City Centre,Desserts,Ice Cream,2,80,30,Card
+1348,2026-02-01,City Centre,Tea,Lemon Tea,2,50,15,Card
+1349,2026-02-01,city centre,Desserts,Brownie,1,90,35,Card
+1350,2026-02-01,Station,Tea,Masala Chai,2,40,12,UPI
+1351,2026-02-01,Station,Snacks,Veg Puff,2,35,15,UPI
+1352,2026-02-01,Station,Tea,Lemon Tea,3,50,15,UPI
+1353,2026-02-02,Campus,Coffee,Cold Coffee,2,160,55,UPI
+1354,2026-02-02,Campus,Tea,Masala Chai,2,40,12,UPI
+1355,2026-02-02,Campus ,Tea,Masala Chai,1,40,12,UPI
+1355,2026-02-02,Campus ,Tea,Masala Chai,1,40,12,UPI
+1356,2026-02-02,Campus,Tea,Masala Chai,4,40,12,Cash
+1357,2026-02-02,Campus,Snacks,Fries,1,110,40,Card
+1358,2026-02-02,City Centre,Coffee,Cappuccino,1,140,45,Cash
+1359,2026-02-02,City Centre,Coffee,Cappuccino,1,140,45,UPI
+1360,2026-02-02,Station,Snacks,Veg Puff,3,35,15,UPI
+1361,2026-02-02,STATION,Tea,Masala Chai,2,40,12,Card
+1362,2026-02-02,Station,Snacks,Veg Puff,4,35,15,UPI
+1363,2026-02-02,Station,Snacks,Sandwich,2,120,50,UPI
+1364,2026-02-03,Campus,Snacks,Fries,1,110,40,Cash
+1365,2026-02-03,Campus,Snacks,Fries,1,110,40,UPI
+1366,2026-02-03,Campus,Coffee,Cappuccino,1,140,45,UPI
+1367,2026-02-03,Campus,Tea,Masala Chai,2,40,12,UPI
+1368,2026-02-03,City Centre,Desserts,Cheesecake,1,180,80,UPI
+1369,2026-02-03,City Centre,Tea,Iced Tea,1,120,35,UPI
+1370,2026-02-03,Station,Tea,Lemon Tea,2,50,15,UPI
+1371,2026-02-03,Station,Snacks,Veg Puff,4,35,15,UPI
+1372,2026-02-03,station,Coffee,Espresso,1,100,30,Card
+1373,2026-02-04,Campus,Coffee,Cold Coffee,1,160,55,Card
+1374,2026-02-04,Campus,Snacks,Fries,2,110,40,UPI
+1375,2026-02-04,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1376,2026-02-04,City Centre,Coffee,Cappuccino,1,140,45,Cash
+1377,2026-02-04,City Centre,Tea,Iced Tea,1,120,35,UPI
+1378,2026-02-04,Station ,Snacks,Veg Puff,2,35,15,Card
+1379,2026-02-04,Station,Snacks,Veg Puff,2,35,15,UPI
+1380,2026-02-04,Station,Tea,Masala Chai,4,40,12,Cash
+1381,2026-02-04,Station,Tea,Lemon Tea,2,50,15,UPI
+1382,2026-02-05,Campus,Snacks,Fries,1,110,40,UPI
+1383,2026-02-05,Campus,Snacks,Fries,1,110,40,UPI
+1384,2026-02-05,CAMPUS,Desserts,Brownie,3,90,35,UPI
+1385,2026-02-05,Campus,Coffee,Cold Coffee,1,160,55,Card
+1386,2026-02-05,City Centre,Snacks,Sandwich,1,120,50,Cash
+1387,2026-02-05,City Centre,Desserts,Cheesecake,1,180,80,UPI
+1388,2026-02-05,City Centre,Coffee,Cappuccino,2,140,45,Cash
+1389,2026-02-05,City Centre,Desserts,Brownie,1,90,35,Card
+1390,2026-02-05,Station,Coffee,Cappuccino,2,140,45,Cash
+1391,2026-02-05,Station,Tea,Masala Chai,4,40,12,UPI
+1392,2026-02-05,Station,Coffee,Espresso,1,100,30,Card
+1393,2026-02-06,Campus,Snacks,Fries,2,110,40,UPI
+1394,2026-02-06,Campus,Desserts,Ice Cream,1,80,30,Card
+1395,2026-02-06,campus,Coffee,Cold Coffee,1,160,55,Cash
+1396,2026-02-06,Campus,Snacks,Fries,2,110,40,Card
+1397,2026-02-06,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1398,2026-02-06,City Centre,Desserts,Ice Cream,2,80,30,UPI
+1399,2026-02-06,City Centre,Coffee,Cappuccino,2,140,45,UPI
+1400,2026-02-06,City Centre,Snacks,Sandwich,1,120,50,UPI
+1401,2026-02-06,Station ,Snacks,Veg Puff,2,35,15,Card
+1402,2026-02-06,Station,Coffee,Cappuccino,1,140,45,UPI
+1403,2026-02-06,Station,Tea,Masala Chai,1,40,12,Cash
+1404,2026-02-06,Station,Tea,Masala Chai,3,40,12,UPI
+1405,2026-02-07,Campus,Desserts,Brownie,1,90,35,Cash
+1406,2026-02-07,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1407,2026-02-07,CAMPUS,Snacks,Fries,1,110,40,Cash
+1408,2026-02-07,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1409,2026-02-07,Campus,Tea,Masala Chai,3,40,12,UPI
+1410,2026-02-07,City Centre,Coffee,Cappuccino,1,140,45,Card
+1411,2026-02-07,City Centre,Snacks,Sandwich,1,120,50,Cash
+1412,2026-02-07,City Centre,Coffee,Espresso,2,100,30,UPI
+1413,2026-02-07,City Centre,Desserts,Ice Cream,2,80,30,UPI
+1414,2026-02-07,City Centre,Coffee,Espresso,1,100,30,Cash
+1415,2026-02-07,Station,Snacks,Veg Puff,2,35,15,Card
+1416,2026-02-07,Station,Tea,Masala Chai,4,40,12,UPI
+1417,2026-02-07,Station,Tea,Masala Chai,3,40,12,Cash
+1418,2026-02-07,station,Tea,Masala Chai,3,40,12,UPI
+1419,2026-02-08,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1420,2026-02-08,Campus,Coffee,Cold Coffee,2,160,55,UPI
+1421,2026-02-08,Campus,Desserts,Ice Cream,1,80,30,UPI
+1422,2026-02-08,City Centre,Tea,Iced Tea,2,120,35,Cash
+1423,2026-02-08,City Centre,Coffee,Espresso,1,100,30,Card
+1424,2026-02-08,City Centre ,Desserts,Cheesecake,2,180,80,UPI
+1425,2026-02-08,City Centre,Snacks,Sandwich,2,120,50,UPI
+1426,2026-02-08,City Centre,Desserts,Brownie,2,90,35,Card
+1427,2026-02-08,Station,Tea,Masala Chai,1,40,12,Cash
+1428,2026-02-08,Station,Snacks,Veg Puff,3,35,15,UPI
+1429,2026-02-08,Station,Snacks,Veg Puff,4,35,15,Card
+1430,2026-02-09,CAMPUS,Snacks,Sandwich,2,120,50,Card
+1431,2026-02-09,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1432,2026-02-09,Campus,Snacks,Fries,2,110,40,UPI
+1433,2026-02-09,City Centre,Tea,Lemon Tea,3,50,15,Cash
+1434,2026-02-09,City Centre,Coffee,Cold Coffee,3,160,55,UPI
+1435,2026-02-09,Station,Coffee,Espresso,1,100,30,UPI
+1436,2026-02-09,Station,Snacks,Sandwich,1,120,50,Cash
+1437,2026-02-09,Station,Tea,Masala Chai,1,40,12,Cash
+1438,2026-02-10,Campus,Desserts,Ice Cream,1,80,30,UPI
+1439,2026-02-10,Campus,Coffee,Cold Coffee,2,160,55,UPI
+1440,2026-02-10,Campus,Snacks,Fries,1,110,40,Card
+1441,2026-02-10,campus,Snacks,Fries,1,110,40,UPI
+1442,2026-02-10,City Centre,Snacks,Sandwich,2,120,50,UPI
+1443,2026-02-10,City Centre,Coffee,Cappuccino,1,140,45,Cash
+1444,2026-02-10,Station,Snacks,Veg Puff,2,35,15,UPI
+1445,2026-02-10,Station,Snacks,Veg Puff,3,35,15,UPI
+1446,2026-02-10,Station,Snacks,Veg Puff,2,35,15,Cash
+1447,2026-02-10,Station ,Snacks,Veg Puff,2,35,15,UPI
+1448,2026-02-11,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1449,2026-02-11,Campus,Tea,Masala Chai,2,40,12,UPI
+1450,2026-02-11,Campus,Desserts,Ice Cream,1,80,30,Card
+1451,2026-02-11,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1452,2026-02-11,City Centre,Coffee,Cappuccino,3,140,45,UPI
+1453,2026-02-11,CITY CENTRE,Desserts,Brownie,2,90,35,Cash
+1454,2026-02-11,City Centre,Tea,Iced Tea,3,120,35,UPI
+1455,2026-02-11,City Centre,Desserts,Cheesecake,2,180,80,Card
+1456,2026-02-11,Station,Coffee,Cappuccino,1,140,45,UPI
+1457,2026-02-11,Station,Tea,Lemon Tea,2,50,15,Cash
+1458,2026-02-11,Station,Tea,Masala Chai,2,40,12,UPI
+1459,2026-02-11,Station,Coffee,Cappuccino,1,140,45,Card
+1460,2026-02-11,Station,Tea,Masala Chai,2,40,12,Cash
+1461,2026-02-12,Campus,Coffee,Cold Coffee,1,160,55,Cash
+1462,2026-02-12,Campus,Snacks,Fries,1,110,40,Cash
+1463,2026-02-12,Campus,Desserts,Ice Cream,1,80,30,UPI
+1464,2026-02-12,campus,Coffee,Cappuccino,1,140,45,UPI
+1465,2026-02-12,Campus,Coffee,Cold Coffee,1,160,55,Cash
+1466,2026-02-12,City Centre,Snacks,Sandwich,2,120,50,Cash
+1467,2026-02-12,City Centre,Snacks,Sandwich,1,120,50,UPI
+1468,2026-02-12,City Centre,Desserts,Brownie,1,90,35,Cash
+1469,2026-02-12,City Centre,Coffee,Espresso,1,100,30,UPI
+1470,2026-02-12,Station ,Tea,Masala Chai,4,40,12,UPI
+1471,2026-02-12,Station,Tea,Masala Chai,1,40,12,Cash
+1472,2026-02-12,Station,Tea,Lemon Tea,4,50,15,UPI
+1473,2026-02-13,Campus,Desserts,Brownie,1,90,35,Cash
+1474,2026-02-13,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1475,2026-02-13,Campus,Desserts,Brownie,2,90,35,UPI
+1476,2026-02-13,CAMPUS,Coffee,Cold Coffee,1,160,55,UPI
+1477,2026-02-13,City Centre,Coffee,Cappuccino,2,140,45,UPI
+1478,2026-02-13,City Centre,Coffee,Cappuccino,3,140,45,UPI
+1479,2026-02-13,City Centre,Coffee,Espresso,1,100,30,Card
+1480,2026-02-13,City Centre,Tea,Lemon Tea,2,50,15,UPI
+1481,2026-02-13,Station,Coffee,Espresso,2,100,30,UPI
+1482,2026-02-13,Station,Snacks,Veg Puff,4,35,15,Card
+1483,2026-02-13,Station,Snacks,Veg Puff,4,35,15,Card
+1484,2026-02-14,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1485,2026-02-14,Campus,Coffee,Cold Coffee,2,160,55,UPI
+1486,2026-02-14,Campus,Tea,Masala Chai,2,40,12,UPI
+1487,2026-02-14,city centre,Coffee,Cappuccino,1,140,45,UPI
+1488,2026-02-14,City Centre,Tea,Iced Tea,2,120,35,UPI
+1489,2026-02-14,City Centre,Coffee,Cappuccino,2,140,45,UPI
+1490,2026-02-14,City Centre,Coffee,Cold Coffee,2,160,55,Cash
+1491,2026-02-14,Station,Coffee,Espresso,2,100,30,Cash
+1492,2026-02-14,Station,Tea,Masala Chai,4,40,12,UPI
+1493,2026-02-14,Station ,Tea,Masala Chai,2,40,12,UPI
+1494,2026-02-14,Station,Snacks,Sandwich,2,120,50,Cash
+1495,2026-02-14,Station,Tea,Masala Chai,3,40,12,Card
+1496,2026-02-15,Campus,Tea,Masala Chai,1,40,12,Card
+1497,2026-02-15,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1498,2026-02-15,Campus,Snacks,Fries,1,110,40,UPI
+1499,2026-02-15,CAMPUS,Coffee,Cold Coffee,1,160,55,UPI
+1500,2026-02-15,Campus,Coffee,Cappuccino,1,140,45,UPI
+1501,2026-02-15,City Centre,Coffee,Cold Coffee,3,160,55,Card
+1502,2026-02-15,City Centre,Coffee,Espresso,2,100,30,UPI
+1503,2026-02-15,City Centre,Desserts,Cheesecake,3,180,80,UPI
+1504,2026-02-15,City Centre,Coffee,Cappuccino,2,140,45,UPI
+1505,2026-02-15,City Centre,Coffee,Cappuccino,1,140,45,UPI
+1506,2026-02-15,City Centre,Desserts,Ice Cream,1,80,30,UPI
+1507,2026-02-15,Station,Tea,Lemon Tea,2,50,15,Card
+1508,2026-02-15,Station,Tea,Lemon Tea,4,50,15,UPI
+1509,2026-02-15,Station,Tea,Lemon Tea,4,50,15,Card
+1510,2026-02-15,station,Snacks,Veg Puff,4,35,15,UPI
+1511,2026-02-15,Station,Tea,Masala Chai,3,40,12,UPI
+1512,2026-02-16,Campus,Snacks,Fries,1,110,40,Card
+1512,2026-02-16,Campus,Snacks,Fries,1,110,40,Card
+1513,2026-02-16,Campus,Desserts,Brownie,2,90,35,UPI
+1514,2026-02-16,Campus,Desserts,Brownie,1,90,35,UPI
+1515,2026-02-16,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1516,2026-02-16,Campus ,Coffee,Cold Coffee,2,160,55,UPI
+1517,2026-02-16,City Centre,Coffee,Cappuccino,3,140,45,UPI
+1518,2026-02-16,City Centre,Coffee,Cappuccino,1,140,45,UPI
+1519,2026-02-16,City Centre,Desserts,Ice Cream,3,80,30,UPI
+1520,2026-02-16,Station,Tea,Masala Chai,1,40,12,UPI
+1521,2026-02-16,Station,Snacks,Veg Puff,2,35,15,UPI
+1522,2026-02-16,STATION,Snacks,Veg Puff,1,35,15,Card
+1523,2026-02-16,Station,Tea,Masala Chai,2,40,12,UPI
+,,,,,,,,
+1524,2026-02-16,Station,Tea,Masala Chai,1,40,12,UPI
+1525,2026-02-17,Campus,Snacks,Sandwich,3,120,50,UPI
+1526,2026-02-17,Campus,Snacks,Sandwich,3,120,50,UPI
+1527,2026-02-17,Campus,Tea,Masala Chai,1,40,12,UPI
+1528,2026-02-17,City Centre,Tea,Lemon Tea,2,50,15,UPI
+1529,2026-02-17,City Centre,Snacks,Sandwich,1,120,50,Card
+1530,2026-02-17,Station,Tea,Masala Chai,2,40,12,UPI
+1531,2026-02-17,Station,Tea,Masala Chai,1,40,12,UPI
+1532,2026-02-17,Station,Tea,Lemon Tea,4,50,15,Cash
+1533,2026-02-17,station,Snacks,Veg Puff,2,35,15,Cash
+1534,2026-02-18,Campus,Coffee,Cold Coffee,2,160,55,UPI
+1535,2026-02-18,Campus,Tea,Masala Chai,4,40,12,UPI
+1536,2026-02-18,Campus,Snacks,Fries,2,110,40,UPI
+1537,2026-02-18,Campus,Snacks,Veg Puff,4,35,15,UPI
+1538,2026-02-18,Campus,Coffee,Cappuccino,1,140,45,Cash
+1539,2026-02-18,City Centre ,Coffee,Cappuccino,2,140,45,UPI
+1540,2026-02-18,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+1541,2026-02-18,City Centre,Tea,Lemon Tea,1,50,15,UPI
+1542,2026-02-18,Station,Snacks,Veg Puff,1,35,15,Card
+1543,2026-02-18,Station,Snacks,Sandwich,1,120,50,Card
+1544,2026-02-18,Station,Snacks,Veg Puff,2,35,15,Cash
+1545,2026-02-18,STATION,Tea,Masala Chai,4,40,12,UPI
+1546,2026-02-19,Campus,Snacks,Fries,3,110,40,UPI
+1547,2026-02-19,Campus,Tea,Masala Chai,2,40,12,UPI
+1548,2026-02-19,Campus,Desserts,Ice Cream,1,80,30,Card
+1549,2026-02-19,Campus,Snacks,Sandwich,3,120,50,Cash
+1550,2026-02-19,City Centre,Coffee,Espresso,1,100,30,UPI
+1551,2026-02-19,City Centre,Coffee,Cappuccino,2,140,45,Card
+1552,2026-02-19,Station,Tea,Masala Chai,3,40,12,UPI
+1553,2026-02-19,Station,Tea,Lemon Tea,2,50,15,UPI
+1554,2026-02-19,Station,Tea,Masala Chai,3,40,12,Cash
+1555,2026-02-19,Station,Snacks,Veg Puff,2,35,15,Card
+1556,2026-02-19,station,Coffee,Espresso,1,100,30,Card
+1557,2026-02-20,Campus,Snacks,Veg Puff,4,35,15,Cash
+1558,2026-02-20,Campus,Desserts,Ice Cream,1,80,30,UPI
+1559,2026-02-20,Campus,Desserts,Brownie,1,90,35,Cash
+1560,2026-02-20,City Centre,Desserts,Brownie,3,90,35,Cash
+1561,2026-02-20,City Centre,Desserts,Ice Cream,1,80,30,UPI
+1562,2026-02-20,Station ,Snacks,Veg Puff,2,35,15,Cash
+1563,2026-02-20,Station,Tea,Masala Chai,2,40,12,UPI
+1564,2026-02-20,Station,Snacks,Veg Puff,2,35,15,Cash
+1565,2026-02-20,Station,Tea,Masala Chai,2,40,12,UPI
+1566,2026-02-21,Campus,Desserts,Brownie,1,90,35,UPI
+1567,2026-02-21,Campus,Snacks,Fries,3,110,40,UPI
+1568,2026-02-21,CAMPUS,Desserts,Brownie,2,90,35,UPI
+1569,2026-02-21,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1570,2026-02-21,Campus,Snacks,Fries,1,110,40,UPI
+1571,2026-02-21,City Centre,Coffee,Espresso,1,100,30,UPI
+1572,2026-02-21,City Centre,Snacks,Sandwich,1,120,50,UPI
+1573,2026-02-21,City Centre,Tea,Lemon Tea,2,50,15,UPI
+1574,2026-02-21,City Centre,Snacks,Sandwich,1,120,50,UPI
+1575,2026-02-21,Station,Coffee,Espresso,1,100,30,UPI
+1576,2026-02-21,Station,Tea,Masala Chai,3,40,12,Card
+1577,2026-02-21,Station,Tea,Masala Chai,1,40,12,Card
+1578,2026-02-22,Campus,Coffee,Cappuccino,1,140,45,Cash
+1579,2026-02-22,campus,Desserts,Ice Cream,1,80,30,Card
+1580,2026-02-22,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1581,2026-02-22,Campus,Desserts,Brownie,3,90,35,Card
+1582,2026-02-22,City Centre,Desserts,Ice Cream,1,80,30,Card
+1583,2026-02-22,City Centre,Desserts,Ice Cream,2,80,30,Cash
+1584,2026-02-22,City Centre,Desserts,Ice Cream,3,80,30,Card
+1585,2026-02-22,City Centre ,Desserts,Cheesecake,3,180,80,Cash
+1586,2026-02-22,Station,Coffee,Espresso,1,100,30,UPI
+1587,2026-02-22,Station,Snacks,Veg Puff,3,35,15,UPI
+1588,2026-02-22,Station,Tea,Masala Chai,1,40,12,Card
+1589,2026-02-23,Campus,Snacks,Sandwich,2,120,50,UPI
+1590,2026-02-23,Campus,Snacks,Fries,2,110,40,Card
+1591,2026-02-23,CAMPUS,Tea,Masala Chai,1,40,12,Cash
+1592,2026-02-23,City Centre,Coffee,Cold Coffee,3,160,55,UPI
+1593,2026-02-23,City Centre,Coffee,Espresso,1,100,30,UPI
+1594,2026-02-23,City Centre,Snacks,Sandwich,2,120,50,UPI
+1595,2026-02-23,Station,Tea,Masala Chai,4,40,12,UPI
+1596,2026-02-23,Station,Tea,Masala Chai,2,40,12,Cash
+1597,2026-02-23,Station,Tea,Lemon Tea,1,50,15,Cash
+1598,2026-02-24,Campus,Snacks,Veg Puff,2,35,15,Card
+1599,2026-02-24,Campus,Snacks,Veg Puff,1,35,15,UPI
+1600,2026-02-24,Campus,Snacks,Veg Puff,2,35,15,Card
+1601,2026-02-24,Campus,Coffee,Cappuccino,2,140,45,UPI
+1602,2026-02-24,city centre,Coffee,Cappuccino,2,140,45,Cash
+1603,2026-02-24,City Centre,Tea,Lemon Tea,1,50,15,Cash
+1604,2026-02-24,City Centre,Snacks,Sandwich,3,120,50,UPI
+1605,2026-02-24,City Centre,Desserts,Cheesecake,1,180,80,Card
+1606,2026-02-24,Station,Tea,Masala Chai,1,40,12,UPI
+1607,2026-02-24,Station,Tea,Lemon Tea,3,50,15,UPI
+1608,2026-02-24,Station ,Snacks,Veg Puff,2,35,15,UPI
+1609,2026-02-24,Station,Tea,Masala Chai,2,40,12,Card
+1610,2026-02-25,Campus,Snacks,Fries,2,110,40,Card
+1611,2026-02-25,Campus,Snacks,Fries,1,110,40,UPI
+1612,2026-02-25,Campus,Snacks,Sandwich,1,120,50,UPI
+1613,2026-02-25,Campus,Tea,Masala Chai,4,40,12,UPI
+1614,2026-02-25,CAMPUS,Coffee,Cold Coffee,1,160,55,Card
+1615,2026-02-25,City Centre,Desserts,Cheesecake,2,180,80,UPI
+1616,2026-02-25,City Centre,Tea,Lemon Tea,3,50,15,UPI
+1617,2026-02-25,City Centre,Tea,Lemon Tea,2,50,15,UPI
+1618,2026-02-25,Station,Tea,Lemon Tea,2,50,15,Card
+1619,2026-02-25,Station,Coffee,Espresso,1,100,30,Card
+1620,2026-02-25,Station,Tea,Masala Chai,2,40,12,UPI
+1621,2026-02-25,Station,Tea,Masala Chai,2,40,12,UPI
+1622,2026-02-25,Station,Snacks,Veg Puff,3,35,15,Card
+1623,2026-02-26,Campus,Desserts,Ice Cream,1,80,30,UPI
+1624,2026-02-26,Campus,Coffee,Cold Coffee,1,160,55,Card
+1625,2026-02-26,campus,Coffee,Cold Coffee,1,160,55,Cash
+1626,2026-02-26,Campus,Snacks,Fries,1,110,40,Cash
+1627,2026-02-26,Campus,Snacks,Fries,3,110,40,Cash
+1628,2026-02-26,City Centre,Coffee,Espresso,1,100,30,UPI
+1629,2026-02-26,City Centre,Coffee,Cappuccino,3,140,45,UPI
+1630,2026-02-26,Station,Snacks,Veg Puff,1,35,15,Cash
+1631,2026-02-26,Station ,Tea,Masala Chai,2,40,12,UPI
+1632,2026-02-26,Station,Coffee,Cappuccino,2,140,45,UPI
+1633,2026-02-26,Station,Coffee,Cappuccino,1,140,45,UPI
+1634,2026-02-27,Campus,Snacks,Sandwich,2,120,50,UPI
+1635,2026-02-27,Campus,Desserts,Brownie,3,90,35,Cash
+1636,2026-02-27,Campus,Snacks,Sandwich,1,120,50,Cash
+1637,2026-02-27,CAMPUS,Snacks,Sandwich,3,120,50,UPI
+1638,2026-02-27,City Centre,Desserts,Brownie,3,90,35,UPI
+1639,2026-02-27,City Centre,Coffee,Cold Coffee,1,160,55,Card
+1640,2026-02-27,Station,Tea,Masala Chai,4,40,12,UPI
+1641,2026-02-27,Station,Tea,Masala Chai,3,40,12,UPI
+1642,2026-02-27,Station,Tea,Masala Chai,3,40,12,Card
+1643,2026-02-27,Station,Snacks,Veg Puff,1,35,15,Card
+1644,2026-02-27,Station,Snacks,Veg Puff,2,35,15,Card
+1645,2026-02-28,Campus,Tea,Masala Chai,2,40,12,Cash
+1646,2026-02-28,Campus,Desserts,Brownie,3,90,35,UPI
+1647,2026-02-28,Campus,Coffee,Cold Coffee,1,160,55,Card
+1648,2026-02-28,city centre,Tea,Iced Tea,2,120,35,UPI
+1649,2026-02-28,City Centre,Desserts,Brownie,1,90,35,Card
+1650,2026-02-28,City Centre,Snacks,Sandwich,3,120,50,UPI
+1651,2026-02-28,City Centre,Coffee,Cappuccino,3,140,45,UPI
+1652,2026-02-28,City Centre,Coffee,Espresso,3,100,30,UPI
+1653,2026-02-28,City Centre,Coffee,Cappuccino,2,140,45,UPI
+1654,2026-02-28,Station ,Snacks,Sandwich,1,120,50,UPI
+1655,2026-02-28,Station,Snacks,Veg Puff,3,35,15,Card
+1656,2026-02-28,Station,Coffee,Cappuccino,1,140,45,UPI
+1657,2026-02-28,Station,Tea,Masala Chai,3,40,12,UPI
+1658,2026-02-28,Station,Tea,Lemon Tea,1,50,15,UPI
+1659,2026-03-01,Campus,Coffee,Cold Coffee,2,160,55,Cash
+1660,2026-03-01,CAMPUS,Tea,Masala Chai,2,40,12,Card
+1661,2026-03-01,Campus,Desserts,Ice Cream,2,80,30,UPI
+1662,2026-03-01,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1663,2026-03-01,City Centre,Desserts,Ice Cream,2,80,30,Card
+1664,2026-03-01,City Centre,Coffee,Espresso,2,100,30,UPI
+1665,2026-03-01,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+1666,2026-03-01,City Centre,Desserts,Ice Cream,1,80,30,UPI
+1667,2026-03-01,City Centre,Snacks,Sandwich,1,120,50,UPI
+1668,2026-03-01,Station,Snacks,Veg Puff,1,35,15,UPI
+1669,2026-03-01,Station,Tea,Lemon Tea,4,50,15,Card
+1669,2026-03-01,Station,Tea,Lemon Tea,4,50,15,Card
+1670,2026-03-01,Station,Snacks,Veg Puff,4,35,15,UPI
+1671,2026-03-02,campus,Desserts,Brownie,1,90,35,UPI
+1672,2026-03-02,Campus,Coffee,Cold Coffee,1,160,55,Card
+1673,2026-03-02,Campus,Coffee,Cold Coffee,3,160,55,UPI
+1674,2026-03-02,Campus,Desserts,Ice Cream,2,80,30,Cash
+1675,2026-03-02,City Centre,Desserts,Cheesecake,3,180,80,Cash
+1676,2026-03-02,City Centre,Coffee,Cappuccino,1,140,45,UPI
+1677,2026-03-02,City Centre ,Tea,Iced Tea,3,120,35,UPI
+1678,2026-03-02,Station,Coffee,Espresso,1,100,30,UPI
+1679,2026-03-02,Station,Tea,Lemon Tea,1,50,15,UPI
+1680,2026-03-02,Station,Tea,Lemon Tea,2,50,15,UPI
+1681,2026-03-03,Campus,Snacks,Veg Puff,2,35,15,UPI
+1682,2026-03-03,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1683,2026-03-03,CAMPUS,Coffee,Cold Coffee,2,160,55,Cash
+1684,2026-03-03,Campus,Desserts,Ice Cream,2,80,30,UPI
+1685,2026-03-03,Campus,Coffee,Cold Coffee,2,160,55,Cash
+1686,2026-03-03,City Centre,Desserts,Cheesecake,2,180,80,Cash
+1687,2026-03-03,City Centre,Tea,Lemon Tea,3,50,15,UPI
+1688,2026-03-03,Station,Coffee,Espresso,2,100,30,Cash
+1689,2026-03-03,Station,Snacks,Veg Puff,2,35,15,Card
+1690,2026-03-03,Station,Coffee,Cappuccino,2,140,45,Cash
+1691,2026-03-04,Campus,Coffee,Cold Coffee,3,160,55,Card
+1692,2026-03-04,Campus,Tea,Masala Chai,2,40,12,UPI
+1693,2026-03-04,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1694,2026-03-04,city centre,Desserts,Cheesecake,1,180,80,UPI
+1695,2026-03-04,City Centre,Desserts,Cheesecake,1,180,80,Card
+1696,2026-03-04,City Centre,Coffee,Cappuccino,1,140,45,Cash
+1697,2026-03-04,City Centre,Desserts,Brownie,2,90,35,UPI
+1698,2026-03-04,Station,Tea,Lemon Tea,2,50,15,UPI
+1699,2026-03-04,Station,Tea,Masala Chai,4,40,12,Card
+1700,2026-03-04,Station ,Snacks,Veg Puff,2,35,15,UPI
+1701,2026-03-05,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1702,2026-03-05,Campus,Coffee,Cold Coffee,3,160,55,Cash
+1703,2026-03-05,Campus,Coffee,Cold Coffee,2,160,55,UPI
+1704,2026-03-05,Campus,Desserts,Brownie,3,90,35,Cash
+1705,2026-03-05,Campus,Snacks,Fries,2,110,40,Cash
+1706,2026-03-05,CITY CENTRE,Coffee,Espresso,1,100,30,Cash
+1707,2026-03-05,City Centre,Tea,Iced Tea,2,120,35,UPI
+1708,2026-03-05,Station,Coffee,Cappuccino,1,140,45,UPI
+1709,2026-03-05,Station,Coffee,Espresso,1,100,30,Card
+1710,2026-03-05,Station,Snacks,Veg Puff,3,35,15,Card
+1711,2026-03-06,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1712,2026-03-06,Campus,Snacks,Veg Puff,1,35,15,Cash
+1713,2026-03-06,Campus,Desserts,Ice Cream,3,80,30,Cash
+1714,2026-03-06,Campus,Desserts,Ice Cream,2,80,30,UPI
+1715,2026-03-06,City Centre,Tea,Iced Tea,2,120,35,Card
+1716,2026-03-06,City Centre,Desserts,Brownie,2,90,35,Card
+1717,2026-03-06,station,Tea,Lemon Tea,4,50,15,UPI
+1718,2026-03-06,Station,Coffee,Cappuccino,2,140,45,UPI
+1719,2026-03-06,Station,Snacks,Sandwich,1,120,50,UPI
+1720,2026-03-06,Station,Tea,Masala Chai,2,40,12,Card
+1721,2026-03-06,Station,Tea,Masala Chai,4,40,12,UPI
+1722,2026-03-07,Campus,Snacks,Fries,2,110,40,UPI
+1723,2026-03-07,Campus ,Snacks,Veg Puff,4,35,15,Card
+1724,2026-03-07,Campus,Coffee,Cappuccino,2,140,45,UPI
+1725,2026-03-07,Campus,Coffee,Cold Coffee,2,160,55,Card
+1726,2026-03-07,City Centre,Snacks,Sandwich,3,120,50,UPI
+1727,2026-03-07,City Centre,Tea,Iced Tea,2,120,35,UPI
+1728,2026-03-07,City Centre,Tea,Lemon Tea,3,50,15,UPI
+1729,2026-03-07,CITY CENTRE,Coffee,Cold Coffee,2,160,55,UPI
+1730,2026-03-07,City Centre,Tea,Lemon Tea,3,50,15,Cash
+1731,2026-03-07,Station,Snacks,Veg Puff,2,35,15,UPI
+1732,2026-03-07,Station,Tea,Masala Chai,3,40,12,Cash
+1733,2026-03-07,Station,Snacks,Veg Puff,2,35,15,Cash
+1734,2026-03-08,Campus,Coffee,Cold Coffee,2,160,55,Cash
+,,,,,,,,
+1735,2026-03-08,Campus,Tea,Masala Chai,2,40,12,UPI
+1736,2026-03-08,Campus,Tea,Masala Chai,1,40,12,UPI
+1737,2026-03-08,Campus,Desserts,Brownie,1,90,35,Cash
+1738,2026-03-08,City Centre,Desserts,Ice Cream,2,80,30,Cash
+1739,2026-03-08,City Centre,Desserts,Cheesecake,1,180,80,UPI
+1740,2026-03-08,city centre,Desserts,Ice Cream,1,80,30,UPI
+1741,2026-03-08,City Centre,Desserts,Ice Cream,3,80,30,Card
+1742,2026-03-08,City Centre,Coffee,Cappuccino,1,140,45,UPI
+1743,2026-03-08,City Centre,Coffee,Cappuccino,1,140,45,UPI
+1744,2026-03-08,Station,Snacks,Veg Puff,1,35,15,UPI
+1745,2026-03-08,Station,Tea,Masala Chai,2,40,12,Cash
+1746,2026-03-08,Station ,Snacks,Veg Puff,4,35,15,Cash
+1747,2026-03-08,Station,Tea,Masala Chai,2,40,12,UPI
+1748,2026-03-08,Station,Tea,Lemon Tea,1,50,15,Card
+1749,2026-03-09,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1750,2026-03-09,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1751,2026-03-09,Campus,Snacks,Fries,2,110,40,UPI
+1752,2026-03-09,CAMPUS,Coffee,Cold Coffee,1,160,55,UPI
+1753,2026-03-09,Campus,Coffee,Cold Coffee,1,160,55,Card
+1754,2026-03-09,City Centre,Coffee,Cappuccino,2,140,45,Card
+1755,2026-03-09,City Centre,Desserts,Cheesecake,3,180,80,UPI
+1756,2026-03-09,City Centre,Coffee,Cold Coffee,1,160,55,Cash
+1757,2026-03-09,Station,Coffee,Espresso,1,100,30,Cash
+1758,2026-03-09,Station,Tea,Lemon Tea,2,50,15,Card
+1759,2026-03-09,Station,Tea,Masala Chai,2,40,12,UPI
+1760,2026-03-10,Campus,Tea,Masala Chai,2,40,12,UPI
+1761,2026-03-10,Campus,Snacks,Veg Puff,2,35,15,UPI
+1762,2026-03-10,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1763,2026-03-10,campus,Snacks,Veg Puff,4,35,15,Card
+1764,2026-03-10,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1765,2026-03-10,City Centre,Coffee,Cappuccino,1,140,45,UPI
+1766,2026-03-10,City Centre,Desserts,Ice Cream,2,80,30,Card
+1767,2026-03-10,City Centre,Desserts,Cheesecake,2,180,80,UPI
+1768,2026-03-10,Station,Tea,Masala Chai,3,40,12,UPI
+1769,2026-03-10,Station ,Tea,Lemon Tea,3,50,15,Card
+1770,2026-03-10,Station,Tea,Masala Chai,3,40,12,UPI
+1771,2026-03-10,Station,Coffee,Cappuccino,1,140,45,UPI
+1772,2026-03-11,Campus,Tea,Masala Chai,1,40,12,UPI
+1773,2026-03-11,Campus,Tea,Masala Chai,1,40,12,Cash
+1774,2026-03-11,Campus,Coffee,Cappuccino,3,140,45,UPI
+1775,2026-03-11,CAMPUS,Coffee,Cold Coffee,1,160,55,Card
+1776,2026-03-11,City Centre,Coffee,Cappuccino,2,140,45,UPI
+1777,2026-03-11,City Centre,Coffee,Espresso,1,100,30,Card
+1778,2026-03-11,Station,Coffee,Espresso,1,100,30,UPI
+1779,2026-03-11,Station,Tea,Lemon Tea,2,50,15,UPI
+1780,2026-03-11,Station,Tea,Masala Chai,3,40,12,Cash
+1781,2026-03-12,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1782,2026-03-12,Campus,Coffee,Cold Coffee,2,160,55,UPI
+1783,2026-03-12,Campus,Snacks,Fries,1,110,40,UPI
+1784,2026-03-12,City Centre,Tea,Iced Tea,1,120,35,UPI
+1785,2026-03-12,City Centre,Coffee,Cold Coffee,2,160,55,UPI
+1786,2026-03-12,city centre,Coffee,Espresso,2,100,30,Card
+1787,2026-03-12,City Centre,Desserts,Cheesecake,1,180,80,Cash
+1788,2026-03-12,Station,Coffee,Espresso,3,100,30,UPI
+1789,2026-03-12,Station,Snacks,Veg Puff,3,35,15,UPI
+1790,2026-03-12,Station,Tea,Masala Chai,2,40,12,UPI
+1791,2026-03-13,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1792,2026-03-13,Campus ,Tea,Masala Chai,1,40,12,Card
+1793,2026-03-13,Campus,Desserts,Brownie,2,90,35,UPI
+1794,2026-03-13,Campus,Coffee,Cold Coffee,3,160,55,UPI
+1795,2026-03-13,City Centre,Coffee,Cappuccino,2,140,45,Cash
+1796,2026-03-13,City Centre,Coffee,Espresso,2,100,30,UPI
+1797,2026-03-13,Station,Tea,Masala Chai,4,40,12,UPI
+1798,2026-03-13,STATION,Tea,Masala Chai,2,40,12,Card
+1799,2026-03-13,Station,Tea,Masala Chai,3,40,12,UPI
+1800,2026-03-13,Station,Tea,Masala Chai,4,40,12,UPI
+1801,2026-03-14,Campus,Snacks,Fries,2,110,40,UPI
+1802,2026-03-14,Campus,Snacks,Fries,1,110,40,Cash
+1803,2026-03-14,Campus,Coffee,Cold Coffee,1,160,55,Cash
+1804,2026-03-14,City Centre,Desserts,Ice Cream,1,80,30,UPI
+1805,2026-03-14,City Centre,Snacks,Sandwich,1,120,50,Cash
+1806,2026-03-14,City Centre,Snacks,Sandwich,2,120,50,UPI
+1807,2026-03-14,City Centre,Snacks,Sandwich,1,120,50,UPI
+1808,2026-03-14,City Centre,Coffee,Cold Coffee,2,160,55,UPI
+1809,2026-03-14,city centre,Coffee,Cold Coffee,1,160,55,UPI
+1810,2026-03-14,Station,Coffee,Espresso,2,100,30,UPI
+1811,2026-03-14,Station,Tea,Masala Chai,3,40,12,Card
+1812,2026-03-14,Station,Tea,Masala Chai,2,40,12,UPI
+1813,2026-03-14,Station,Tea,Masala Chai,4,40,12,UPI
+1814,2026-03-15,Campus,Snacks,Fries,3,110,40,UPI
+1815,2026-03-15,Campus ,Coffee,Cold Coffee,2,160,55,UPI
+1816,2026-03-15,Campus,Coffee,Cappuccino,2,140,45,Card
+1817,2026-03-15,City Centre,Coffee,Cappuccino,1,140,45,UPI
+1818,2026-03-15,City Centre,Desserts,Brownie,1,90,35,Card
+1819,2026-03-15,City Centre,Desserts,Ice Cream,1,80,30,UPI
+1820,2026-03-15,City Centre,Desserts,Cheesecake,3,180,80,Card
+1821,2026-03-15,CITY CENTRE,Tea,Iced Tea,2,120,35,UPI
+1822,2026-03-15,City Centre,Coffee,Cold Coffee,2,160,55,UPI
+1823,2026-03-15,Station,Tea,Masala Chai,1,40,12,UPI
+1824,2026-03-15,Station,Snacks,Veg Puff,2,35,15,UPI
+1825,2026-03-15,Station,Tea,Masala Chai,2,40,12,UPI
+1826,2026-03-16,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1826,2026-03-16,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1827,2026-03-16,Campus,Tea,Masala Chai,2,40,12,UPI
+1828,2026-03-16,Campus,Coffee,Cold Coffee,3,160,55,Cash
+1829,2026-03-16,Campus,Coffee,Cold Coffee,2,160,55,UPI
+1830,2026-03-16,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1831,2026-03-16,City Centre,Snacks,Sandwich,1,120,50,UPI
+1832,2026-03-16,city centre,Desserts,Cheesecake,2,180,80,Card
+1833,2026-03-16,Station,Snacks,Veg Puff,2,35,15,UPI
+1834,2026-03-16,Station,Tea,Masala Chai,1,40,12,Card
+1835,2026-03-16,Station,Tea,Masala Chai,4,40,12,Cash
+1836,2026-03-16,Station,Tea,Masala Chai,2,40,12,UPI
+1837,2026-03-16,Station,Coffee,Espresso,2,100,30,Card
+1838,2026-03-17,Campus ,Snacks,Sandwich,1,120,50,UPI
+1839,2026-03-17,Campus,Desserts,Ice Cream,2,80,30,Card
+1840,2026-03-17,Campus,Coffee,Cold Coffee,2,160,55,Cash
+1841,2026-03-17,Campus,Coffee,Cold Coffee,2,160,55,UPI
+1842,2026-03-17,Campus,Coffee,Cappuccino,1,140,45,Card
+1843,2026-03-17,City Centre,Coffee,Espresso,3,100,30,Card
+1844,2026-03-17,CITY CENTRE,Desserts,Ice Cream,1,80,30,Card
+1845,2026-03-17,Station,Tea,Masala Chai,2,40,12,Cash
+1846,2026-03-17,Station,Tea,Masala Chai,2,40,12,UPI
+1847,2026-03-17,Station,Tea,Lemon Tea,1,50,15,UPI
+1848,2026-03-17,Station,Tea,Masala Chai,4,40,12,UPI
+1849,2026-03-17,Station,Tea,Masala Chai,2,40,12,Card
+1850,2026-03-18,Campus,Desserts,Ice Cream,3,80,30,UPI
+1851,2026-03-18,Campus,Tea,Masala Chai,2,40,12,Card
+1852,2026-03-18,Campus,Snacks,Sandwich,2,120,50,UPI
+1853,2026-03-18,City Centre,Coffee,Cappuccino,3,140,45,Cash
+1854,2026-03-18,City Centre,Coffee,Cold Coffee,3,160,55,Cash
+1855,2026-03-18,station,Coffee,Espresso,2,100,30,UPI
+1856,2026-03-18,Station,Snacks,Veg Puff,1,35,15,UPI
+1857,2026-03-18,Station,Tea,Masala Chai,4,40,12,UPI
+1858,2026-03-18,Station,Tea,Lemon Tea,2,50,15,UPI
+1859,2026-03-19,Campus,Snacks,Fries,1,110,40,UPI
+1860,2026-03-19,Campus,Desserts,Ice Cream,1,80,30,UPI
+1861,2026-03-19,Campus ,Coffee,Cold Coffee,2,160,55,Cash
+1862,2026-03-19,Campus,Snacks,Veg Puff,1,35,15,Card
+1863,2026-03-19,City Centre,Tea,Iced Tea,1,120,35,Card
+1864,2026-03-19,City Centre,Desserts,Cheesecake,2,180,80,UPI
+1865,2026-03-19,City Centre,Tea,Iced Tea,2,120,35,Cash
+1866,2026-03-19,City Centre,Tea,Iced Tea,1,120,35,UPI
+1867,2026-03-19,STATION,Tea,Masala Chai,4,40,12,UPI
+1868,2026-03-19,Station,Snacks,Veg Puff,4,35,15,Cash
+1869,2026-03-19,Station,Tea,Masala Chai,3,40,12,UPI
+1870,2026-03-19,Station,Snacks,Veg Puff,2,35,15,Card
+1871,2026-03-19,Station,Snacks,Veg Puff,2,35,15,Cash
+1872,2026-03-20,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1873,2026-03-20,Campus,Tea,Masala Chai,2,40,12,UPI
+1874,2026-03-20,Campus,Tea,Masala Chai,4,40,12,Cash
+1875,2026-03-20,Campus,Snacks,Sandwich,2,120,50,Card
+1876,2026-03-20,City Centre,Desserts,Ice Cream,1,80,30,UPI
+1877,2026-03-20,City Centre,Coffee,Espresso,2,100,30,UPI
+1878,2026-03-20,station,Tea,Masala Chai,2,40,12,UPI
+1879,2026-03-20,Station,Tea,Masala Chai,1,40,12,UPI
+1880,2026-03-20,Station,Tea,Masala Chai,4,40,12,UPI
+1881,2026-03-20,Station,Snacks,Veg Puff,2,35,15,Card
+1882,2026-03-21,Campus,Coffee,Cold Coffee,2,160,55,Card
+1883,2026-03-21,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1884,2026-03-21,Campus ,Desserts,Ice Cream,1,80,30,UPI
+1885,2026-03-21,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1886,2026-03-21,Campus,Snacks,Fries,3,110,40,UPI
+1887,2026-03-21,City Centre,Coffee,Cold Coffee,2,160,55,UPI
+1888,2026-03-21,City Centre,Desserts,Ice Cream,1,80,30,UPI
+1889,2026-03-21,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+1890,2026-03-21,CITY CENTRE,Coffee,Cold Coffee,2,160,55,Cash
+1891,2026-03-21,City Centre,Desserts,Cheesecake,2,180,80,Card
+1892,2026-03-21,City Centre,Desserts,Ice Cream,1,80,30,Card
+1893,2026-03-21,Station,Snacks,Veg Puff,4,35,15,UPI
+1894,2026-03-21,Station,Tea,Lemon Tea,3,50,15,Card
+1895,2026-03-21,Station,Tea,Masala Chai,2,40,12,UPI
+1896,2026-03-21,Station,Tea,Lemon Tea,3,50,15,Cash
+1897,2026-03-22,Campus,Coffee,Cold Coffee,2,160,55,UPI
+1898,2026-03-22,Campus,Coffee,Cold Coffee,3,160,55,Card
+1899,2026-03-22,Campus,Snacks,Sandwich,2,120,50,UPI
+1900,2026-03-22,Campus,Snacks,Fries,2,110,40,UPI
+1901,2026-03-22,campus,Snacks,Fries,2,110,40,Cash
+1902,2026-03-22,City Centre,Desserts,Ice Cream,1,80,30,UPI
+1903,2026-03-22,City Centre,Coffee,Espresso,1,100,30,Cash
+1904,2026-03-22,City Centre,Desserts,Brownie,1,90,35,UPI
+1905,2026-03-22,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+1906,2026-03-22,City Centre,Coffee,Cappuccino,1,140,45,Cash
+1907,2026-03-22,Station ,Tea,Masala Chai,4,40,12,UPI
+1908,2026-03-22,Station,Snacks,Veg Puff,4,35,15,Card
+1909,2026-03-22,Station,Snacks,Veg Puff,4,35,15,Card
+1910,2026-03-22,Station,Tea,Lemon Tea,3,50,15,UPI
+1911,2026-03-23,Campus,Coffee,Cold Coffee,3,160,55,UPI
+1912,2026-03-23,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1913,2026-03-23,CAMPUS,Desserts,Ice Cream,1,80,30,UPI
+1914,2026-03-23,City Centre,Desserts,Ice Cream,2,80,30,Card
+1915,2026-03-23,City Centre,Tea,Iced Tea,2,120,35,UPI
+1916,2026-03-23,City Centre,Snacks,Sandwich,2,120,50,Card
+1917,2026-03-23,Station,Snacks,Veg Puff,4,35,15,Cash
+1918,2026-03-23,Station,Tea,Lemon Tea,4,50,15,UPI
+1919,2026-03-23,Station,Tea,Masala Chai,2,40,12,UPI
+1920,2026-03-23,Station,Tea,Lemon Tea,1,50,15,UPI
+1921,2026-03-24,Campus,Snacks,Fries,1,110,40,UPI
+1922,2026-03-24,Campus,Desserts,Ice Cream,2,80,30,Card
+1923,2026-03-24,Campus,Desserts,Ice Cream,1,80,30,Cash
+1924,2026-03-24,campus,Desserts,Brownie,2,90,35,UPI
+1925,2026-03-24,Campus,Desserts,Ice Cream,1,80,30,Card
+1926,2026-03-24,City Centre,Coffee,Cappuccino,3,140,45,Cash
+1927,2026-03-24,City Centre,Desserts,Cheesecake,1,180,80,Cash
+1928,2026-03-24,Station,Coffee,Espresso,3,100,30,UPI
+1929,2026-03-24,Station,Snacks,Sandwich,2,120,50,UPI
+1930,2026-03-24,Station ,Coffee,Cappuccino,1,140,45,UPI
+1931,2026-03-24,Station,Snacks,Sandwich,3,120,50,Cash
+1932,2026-03-24,Station,Tea,Masala Chai,2,40,12,Card
+1933,2026-03-25,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1934,2026-03-25,Campus,Tea,Masala Chai,2,40,12,Card
+1935,2026-03-25,Campus,Coffee,Cold Coffee,2,160,55,UPI
+1936,2026-03-25,CITY CENTRE,Tea,Iced Tea,2,120,35,UPI
+1937,2026-03-25,City Centre,Desserts,Ice Cream,1,80,30,Card
+1938,2026-03-25,City Centre,Desserts,Cheesecake,1,180,80,UPI
+1939,2026-03-25,City Centre,Coffee,Cold Coffee,2,160,55,UPI
+1940,2026-03-25,Station,Tea,Masala Chai,1,40,12,UPI
+1941,2026-03-25,Station,Snacks,Veg Puff,3,35,15,Card
+1942,2026-03-25,Station,Snacks,Veg Puff,3,35,15,UPI
+1943,2026-03-26,Campus,Coffee,Cold Coffee,3,160,55,Cash
+1944,2026-03-26,Campus,Desserts,Ice Cream,1,80,30,UPI
+1945,2026-03-26,Campus,Coffee,Cappuccino,1,140,45,UPI
+,,,,,,,,
+1946,2026-03-26,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1947,2026-03-26,campus,Coffee,Cold Coffee,1,160,55,UPI
+1948,2026-03-26,City Centre,Tea,Iced Tea,2,120,35,Card
+1949,2026-03-26,City Centre,Coffee,Cappuccino,1,140,45,UPI
+1950,2026-03-26,Station,Snacks,Veg Puff,1,35,15,Card
+1951,2026-03-26,Station,Tea,Masala Chai,4,40,12,UPI
+1952,2026-03-26,Station,Tea,Masala Chai,2,40,12,UPI
+1953,2026-03-26,Station ,Tea,Masala Chai,4,40,12,UPI
+1954,2026-03-27,Campus,Coffee,Cold Coffee,2,160,55,UPI
+1955,2026-03-27,Campus,Coffee,Cold Coffee,2,160,55,UPI
+1956,2026-03-27,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1957,2026-03-27,Campus,Snacks,Sandwich,3,120,50,Cash
+1958,2026-03-27,City Centre,Coffee,Cold Coffee,1,160,55,Card
+1959,2026-03-27,CITY CENTRE,Desserts,Ice Cream,1,80,30,UPI
+1960,2026-03-27,Station,Tea,Masala Chai,2,40,12,UPI
+1961,2026-03-27,Station,Tea,Lemon Tea,2,50,15,UPI
+1962,2026-03-27,Station,Tea,Masala Chai,3,40,12,Cash
+1963,2026-03-28,Campus,Snacks,Fries,1,110,40,Cash
+1964,2026-03-28,Campus,Snacks,Sandwich,1,120,50,Card
+1965,2026-03-28,Campus,Desserts,Ice Cream,1,80,30,UPI
+1966,2026-03-28,Campus,Coffee,Cold Coffee,1,160,55,Cash
+1967,2026-03-28,City Centre,Tea,Lemon Tea,2,50,15,Card
+1968,2026-03-28,City Centre,Tea,Iced Tea,1,120,35,UPI
+1969,2026-03-28,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+1970,2026-03-28,city centre,Coffee,Cappuccino,1,140,45,UPI
+1971,2026-03-28,Station,Snacks,Sandwich,1,120,50,UPI
+1972,2026-03-28,Station,Tea,Masala Chai,2,40,12,Cash
+1973,2026-03-28,Station,Coffee,Cappuccino,1,140,45,Cash
+1974,2026-03-29,Campus,Coffee,Cold Coffee,1,160,55,UPI
+1975,2026-03-29,Campus,Coffee,Cappuccino,1,140,45,UPI
+1976,2026-03-29,Campus ,Snacks,Sandwich,2,120,50,Cash
+1977,2026-03-29,Campus,Tea,Masala Chai,2,40,12,Card
+1978,2026-03-29,City Centre,Snacks,Sandwich,1,120,50,Card
+1979,2026-03-29,City Centre,Desserts,Cheesecake,3,180,80,UPI
+1980,2026-03-29,City Centre,Tea,Iced Tea,2,120,35,UPI
+1981,2026-03-29,City Centre,Tea,Iced Tea,1,120,35,Card
+1982,2026-03-29,CITY CENTRE,Coffee,Cold Coffee,1,160,55,UPI
+1983,2026-03-29,City Centre,Desserts,Cheesecake,3,180,80,Cash
+1983,2026-03-29,City Centre,Desserts,Cheesecake,3,180,80,Cash
+1984,2026-03-29,Station,Snacks,Veg Puff,2,35,15,Card
+1985,2026-03-29,Station,Tea,Masala Chai,4,40,12,UPI
+1986,2026-03-29,Station,Tea,Masala Chai,1,40,12,Card
+1987,2026-03-30,Campus,Coffee,Cold Coffee,3,160,55,UPI
+1988,2026-03-30,Campus,Tea,Masala Chai,2,40,12,UPI
+1989,2026-03-30,Campus,Snacks,Fries,1,110,40,Cash
+1990,2026-03-30,Campus,Coffee,Cappuccino,2,140,45,UPI
+1991,2026-03-30,Campus,Tea,Masala Chai,1,40,12,UPI
+1992,2026-03-30,City Centre,Desserts,Brownie,1,90,35,UPI
+1993,2026-03-30,city centre,Tea,Lemon Tea,2,50,15,UPI
+1994,2026-03-30,Station,Snacks,Veg Puff,2,35,15,UPI
+1995,2026-03-30,Station,Tea,Masala Chai,1,40,12,UPI
+1996,2026-03-30,Station,Coffee,Espresso,3,100,30,UPI
+1997,2026-03-30,Station,Tea,Lemon Tea,1,50,15,Card
+1998,2026-03-31,Campus,Snacks,Sandwich,1,120,50,UPI
+1999,2026-03-31,Campus ,Snacks,Fries,1,110,40,UPI
+2000,2026-03-31,Campus,Snacks,Veg Puff,4,35,15,UPI
+2001,2026-03-31,City Centre,Coffee,Cappuccino,2,140,45,UPI
+2002,2026-03-31,City Centre,Snacks,Sandwich,2,120,50,UPI
+2003,2026-03-31,City Centre,Tea,Iced Tea,1,120,35,Card
+2004,2026-03-31,City Centre,Coffee,Cappuccino,2,140,45,UPI
+2005,2026-03-31,STATION,Coffee,Espresso,1,100,30,Cash
+2006,2026-03-31,Station,Tea,Masala Chai,4,40,12,Card
+2007,2026-03-31,Station,Snacks,Sandwich,2,120,50,UPI
+2008,2026-03-31,Station,Tea,Lemon Tea,4,50,15,UPI
+2009,2026-03-31,Station,Tea,Masala Chai,1,40,12,UPI
+2010,2026-04-01,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2011,2026-04-01,Campus,Tea,Masala Chai,1,40,12,UPI
+2012,2026-04-01,Campus,Desserts,Ice Cream,1,80,30,UPI
+2013,2026-04-01,City Centre,Coffee,Cappuccino,2,140,45,Card
+2014,2026-04-01,City Centre,Desserts,Brownie,1,90,35,Cash
+2015,2026-04-01,City Centre,Coffee,Cappuccino,1,140,45,Card
+2016,2026-04-01,city centre,Tea,Iced Tea,1,120,35,Cash
+2017,2026-04-01,Station,Snacks,Sandwich,3,120,50,Card
+2018,2026-04-01,Station,Snacks,Veg Puff,1,35,15,UPI
+2019,2026-04-01,Station,Tea,Lemon Tea,4,50,15,UPI
+2020,2026-04-01,Station,Snacks,Veg Puff,2,35,15,UPI
+2021,2026-04-01,Station,Snacks,Sandwich,2,120,50,UPI
+2022,2026-04-02,Campus ,Coffee,Cold Coffee,1,160,55,UPI
+2023,2026-04-02,Campus,Coffee,Cold Coffee,1,160,55,UPI
+2024,2026-04-02,Campus,Coffee,Cold Coffee,1,160,55,UPI
+2025,2026-04-02,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+2026,2026-04-02,City Centre,Tea,Iced Tea,1,120,35,UPI
+2027,2026-04-02,City Centre,Desserts,Ice Cream,3,80,30,Card
+2028,2026-04-02,STATION,Snacks,Sandwich,1,120,50,UPI
+2029,2026-04-02,Station,Snacks,Veg Puff,3,35,15,UPI
+2030,2026-04-02,Station,Coffee,Espresso,1,100,30,UPI
+2031,2026-04-03,Campus,Snacks,Fries,2,110,40,Cash
+2032,2026-04-03,Campus,Tea,Masala Chai,2,40,12,UPI
+2033,2026-04-03,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2034,2026-04-03,City Centre,Desserts,Cheesecake,2,180,80,Card
+2035,2026-04-03,City Centre,Tea,Lemon Tea,2,50,15,UPI
+2036,2026-04-03,City Centre,Tea,Iced Tea,1,120,35,UPI
+2037,2026-04-03,City Centre,Desserts,Ice Cream,1,80,30,UPI
+2038,2026-04-03,Station,Tea,Masala Chai,2,40,12,UPI
+2039,2026-04-03,station,Tea,Masala Chai,2,40,12,Card
+2040,2026-04-03,Station,Tea,Masala Chai,2,40,12,UPI
+2041,2026-04-04,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2042,2026-04-04,Campus,Desserts,Brownie,1,90,35,Cash
+2043,2026-04-04,Campus,Coffee,Cold Coffee,1,160,55,UPI
+2044,2026-04-04,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2045,2026-04-04,City Centre ,Coffee,Espresso,3,100,30,Cash
+2046,2026-04-04,City Centre,Coffee,Cold Coffee,1,160,55,Card
+2047,2026-04-04,City Centre,Coffee,Cold Coffee,2,160,55,UPI
+2048,2026-04-04,City Centre,Tea,Iced Tea,1,120,35,UPI
+2049,2026-04-04,City Centre,Desserts,Ice Cream,1,80,30,UPI
+2050,2026-04-04,City Centre,Coffee,Cold Coffee,3,160,55,UPI
+2051,2026-04-04,STATION,Tea,Masala Chai,1,40,12,UPI
+2052,2026-04-04,Station,Coffee,Cappuccino,2,140,45,UPI
+2053,2026-04-04,Station,Tea,Masala Chai,2,40,12,UPI
+2054,2026-04-05,Campus,Desserts,Ice Cream,3,80,30,UPI
+2055,2026-04-05,Campus,Snacks,Fries,3,110,40,UPI
+2056,2026-04-05,Campus,Coffee,Cold Coffee,1,160,55,Card
+2057,2026-04-05,Campus,Snacks,Fries,3,110,40,UPI
+2058,2026-04-05,Campus,Desserts,Ice Cream,1,80,30,UPI
+2059,2026-04-05,City Centre,Tea,Iced Tea,1,120,35,UPI
+2060,2026-04-05,City Centre,Desserts,Brownie,1,90,35,UPI
+2061,2026-04-05,City Centre,Desserts,Cheesecake,2,180,80,Card
+2062,2026-04-05,city centre,Coffee,Cappuccino,1,140,45,Card
+2063,2026-04-05,Station,Snacks,Veg Puff,2,35,15,UPI
+2064,2026-04-05,Station,Snacks,Veg Puff,4,35,15,UPI
+2065,2026-04-05,Station,Tea,Masala Chai,2,40,12,UPI
+2066,2026-04-05,Station,Tea,Masala Chai,3,40,12,Card
+2067,2026-04-06,Campus,Coffee,Cold Coffee,2,160,55,Card
+2068,2026-04-06,Campus ,Tea,Masala Chai,2,40,12,UPI
+2069,2026-04-06,Campus,Coffee,Cold Coffee,1,160,55,Cash
+2070,2026-04-06,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+2071,2026-04-06,City Centre,Coffee,Cappuccino,3,140,45,UPI
+2072,2026-04-06,City Centre,Coffee,Cold Coffee,3,160,55,Card
+2073,2026-04-06,City Centre,Coffee,Espresso,1,100,30,Card
+2074,2026-04-06,STATION,Coffee,Espresso,1,100,30,UPI
+2075,2026-04-06,Station,Tea,Lemon Tea,2,50,15,UPI
+2076,2026-04-06,Station,Snacks,Veg Puff,4,35,15,UPI
+2077,2026-04-07,Campus,Tea,Masala Chai,3,40,12,UPI
+2078,2026-04-07,Campus,Coffee,Cold Coffee,1,160,55,Cash
+2079,2026-04-07,Campus,Coffee,Cold Coffee,2,160,55,Cash
+2080,2026-04-07,Campus,Desserts,Ice Cream,1,80,30,Card
+2081,2026-04-07,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2082,2026-04-07,City Centre,Coffee,Espresso,2,100,30,UPI
+2083,2026-04-07,City Centre,Desserts,Ice Cream,2,80,30,Card
+2084,2026-04-07,Station,Snacks,Veg Puff,2,35,15,UPI
+2085,2026-04-07,station,Tea,Lemon Tea,4,50,15,UPI
+2086,2026-04-07,Station,Tea,Masala Chai,2,40,12,Card
+2087,2026-04-07,Station,Snacks,Sandwich,1,120,50,UPI
+2088,2026-04-08,Campus,Coffee,Cold Coffee,1,160,55,Cash
+2089,2026-04-08,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2090,2026-04-08,Campus,Desserts,Ice Cream,1,80,30,Cash
+2091,2026-04-08,Campus ,Coffee,Cold Coffee,2,160,55,UPI
+2092,2026-04-08,Campus,Snacks,Fries,1,110,40,UPI
+2093,2026-04-08,City Centre,Tea,Iced Tea,3,120,35,UPI
+2094,2026-04-08,City Centre,Desserts,Brownie,1,90,35,UPI
+2095,2026-04-08,Station,Snacks,Veg Puff,2,35,15,Card
+2096,2026-04-08,Station,Tea,Masala Chai,4,40,12,Card
+2097,2026-04-08,STATION,Tea,Masala Chai,4,40,12,Cash
+2098,2026-04-09,Campus,Snacks,Fries,3,110,40,Cash
+2099,2026-04-09,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2100,2026-04-09,Campus,Coffee,Cold Coffee,3,160,55,UPI
+2101,2026-04-09,Campus,Coffee,Cold Coffee,1,160,55,Cash
+2102,2026-04-09,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2103,2026-04-09,City Centre,Coffee,Cold Coffee,1,160,55,Card
+2104,2026-04-09,City Centre,Tea,Lemon Tea,4,50,15,UPI
+2105,2026-04-09,City Centre,Snacks,Sandwich,2,120,50,Card
+2106,2026-04-09,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2107,2026-04-09,Station,Tea,Masala Chai,3,40,12,UPI
+2108,2026-04-09,station,Tea,Masala Chai,2,40,12,UPI
+2109,2026-04-09,Station,Tea,Masala Chai,4,40,12,UPI
+2110,2026-04-09,Station,Snacks,Veg Puff,2,35,15,UPI
+2111,2026-04-09,Station,Snacks,Sandwich,1,120,50,Card
+2112,2026-04-10,Campus,Coffee,Cold Coffee,1,160,55,Cash
+2113,2026-04-10,Campus,Snacks,Fries,3,110,40,UPI
+2114,2026-04-10,Campus ,Snacks,Fries,1,110,40,UPI
+2115,2026-04-10,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2116,2026-04-10,City Centre,Desserts,Brownie,1,90,35,Cash
+2117,2026-04-10,City Centre,Coffee,Cold Coffee,1,160,55,Card
+2118,2026-04-10,City Centre,Coffee,Cappuccino,2,140,45,UPI
+2119,2026-04-10,Station,Tea,Lemon Tea,4,50,15,UPI
+2120,2026-04-10,STATION,Coffee,Cappuccino,2,140,45,UPI
+2121,2026-04-10,Station,Tea,Masala Chai,2,40,12,UPI
+2122,2026-04-11,Campus,Tea,Masala Chai,3,40,12,UPI
+2123,2026-04-11,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2124,2026-04-11,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2125,2026-04-11,Campus,Coffee,Cold Coffee,1,160,55,UPI
+2126,2026-04-11,City Centre,Tea,Iced Tea,1,120,35,Card
+2127,2026-04-11,City Centre,Desserts,Cheesecake,2,180,80,UPI
+2128,2026-04-11,City Centre,Tea,Iced Tea,3,120,35,UPI
+2129,2026-04-11,City Centre,Tea,Iced Tea,1,120,35,UPI
+2130,2026-04-11,Station,Tea,Masala Chai,3,40,12,Cash
+2131,2026-04-11,station,Snacks,Veg Puff,1,35,15,UPI
+2132,2026-04-11,Station,Tea,Masala Chai,2,40,12,Cash
+2133,2026-04-11,Station,Coffee,Espresso,3,100,30,Cash
+2134,2026-04-12,Campus,Coffee,Cold Coffee,1,160,55,Card
+2135,2026-04-12,Campus,Snacks,Sandwich,1,120,50,Cash
+2136,2026-04-12,Campus,Desserts,Ice Cream,1,80,30,UPI
+2137,2026-04-12,Campus ,Desserts,Ice Cream,2,80,30,UPI
+2138,2026-04-12,City Centre,Desserts,Cheesecake,2,180,80,Cash
+2139,2026-04-12,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2140,2026-04-12,City Centre,Desserts,Ice Cream,3,80,30,Card
+2140,2026-04-12,City Centre,Desserts,Ice Cream,3,80,30,Card
+2141,2026-04-12,City Centre,Coffee,Espresso,2,100,30,Card
+2142,2026-04-12,City Centre,Tea,Lemon Tea,2,50,15,UPI
+2143,2026-04-12,STATION,Tea,Lemon Tea,4,50,15,Card
+2144,2026-04-12,Station,Tea,Lemon Tea,2,50,15,UPI
+2145,2026-04-12,Station,Tea,Masala Chai,3,40,12,Cash
+2146,2026-04-13,Campus,Desserts,Ice Cream,1,80,30,UPI
+2147,2026-04-13,Campus,Snacks,Veg Puff,3,35,15,UPI
+2148,2026-04-13,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2149,2026-04-13,City Centre,Desserts,Ice Cream,2,80,30,Cash
+2150,2026-04-13,City Centre,Desserts,Ice Cream,1,80,30,UPI
+2151,2026-04-13,City Centre,Tea,Iced Tea,1,120,35,UPI
+2152,2026-04-13,Station,Coffee,Espresso,2,100,30,UPI
+2153,2026-04-13,Station,Tea,Lemon Tea,2,50,15,UPI
+2154,2026-04-13,station,Coffee,Cappuccino,1,140,45,UPI
+2155,2026-04-13,Station,Tea,Masala Chai,2,40,12,UPI
+2156,2026-04-14,Campus,Desserts,Ice Cream,1,80,30,UPI
+,,,,,,,,
+2157,2026-04-14,Campus,Coffee,Cold Coffee,3,160,55,Card
+2158,2026-04-14,Campus,Desserts,Ice Cream,1,80,30,UPI
+2159,2026-04-14,Campus,Desserts,Ice Cream,2,80,30,Cash
+2160,2026-04-14,Campus ,Coffee,Cappuccino,1,140,45,UPI
+2161,2026-04-14,City Centre,Desserts,Cheesecake,1,180,80,UPI
+2162,2026-04-14,City Centre,Coffee,Cappuccino,3,140,45,Card
+2163,2026-04-14,City Centre,Tea,Lemon Tea,3,50,15,Card
+2164,2026-04-14,Station,Coffee,Cappuccino,1,140,45,UPI
+2165,2026-04-14,Station,Snacks,Veg Puff,1,35,15,UPI
+2166,2026-04-14,STATION,Tea,Masala Chai,2,40,12,UPI
+2167,2026-04-14,Station,Snacks,Sandwich,2,120,50,Cash
+2168,2026-04-14,Station,Coffee,Espresso,1,100,30,UPI
+2169,2026-04-15,Campus,Coffee,Cold Coffee,1,160,55,Cash
+2170,2026-04-15,Campus,Snacks,Fries,1,110,40,Cash
+2171,2026-04-15,Campus,Coffee,Cappuccino,2,140,45,UPI
+2172,2026-04-15,City Centre,Coffee,Cold Coffee,3,160,55,UPI
+2173,2026-04-15,City Centre,Desserts,Ice Cream,1,80,30,UPI
+2174,2026-04-15,City Centre,Coffee,Cold Coffee,1,160,55,Cash
+2175,2026-04-15,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2176,2026-04-15,Station,Snacks,Sandwich,1,120,50,UPI
+2177,2026-04-15,station,Tea,Masala Chai,3,40,12,Card
+2178,2026-04-15,Station,Tea,Masala Chai,4,40,12,UPI
+2179,2026-04-16,Campus,Desserts,Ice Cream,1,80,30,UPI
+2180,2026-04-16,Campus,Tea,Masala Chai,1,40,12,UPI
+2181,2026-04-16,Campus,Coffee,Cold Coffee,1,160,55,UPI
+2182,2026-04-16,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2183,2026-04-16,Campus ,Snacks,Fries,1,110,40,UPI
+2184,2026-04-16,City Centre,Tea,Iced Tea,3,120,35,UPI
+2185,2026-04-16,City Centre,Coffee,Espresso,1,100,30,UPI
+2186,2026-04-16,City Centre,Coffee,Espresso,1,100,30,UPI
+2187,2026-04-16,Station,Snacks,Veg Puff,3,35,15,Cash
+2188,2026-04-16,Station,Coffee,Espresso,1,100,30,UPI
+2189,2026-04-16,STATION,Tea,Masala Chai,3,40,12,UPI
+2190,2026-04-16,Station,Tea,Masala Chai,4,40,12,UPI
+2191,2026-04-16,Station,Coffee,Cappuccino,2,140,45,Cash
+2192,2026-04-17,Campus,Snacks,Veg Puff,3,35,15,UPI
+2193,2026-04-17,Campus,Coffee,Cold Coffee,1,160,55,Cash
+2194,2026-04-17,Campus,Desserts,Ice Cream,1,80,30,UPI
+2195,2026-04-17,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2196,2026-04-17,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2197,2026-04-17,City Centre,Snacks,Sandwich,1,120,50,Cash
+2198,2026-04-17,Station,Tea,Lemon Tea,2,50,15,Card
+2199,2026-04-17,Station,Tea,Lemon Tea,4,50,15,Cash
+2200,2026-04-17,station,Snacks,Veg Puff,2,35,15,Cash
+2201,2026-04-18,Campus,Desserts,Ice Cream,1,80,30,Cash
+2202,2026-04-18,Campus,Snacks,Veg Puff,3,35,15,UPI
+2203,2026-04-18,Campus,Desserts,Ice Cream,1,80,30,Cash
+2204,2026-04-18,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2205,2026-04-18,Campus,Coffee,Cappuccino,2,140,45,Cash
+2206,2026-04-18,City Centre ,Desserts,Cheesecake,1,180,80,UPI
+2207,2026-04-18,City Centre,Tea,Iced Tea,2,120,35,UPI
+2208,2026-04-18,City Centre,Desserts,Ice Cream,1,80,30,UPI
+2209,2026-04-18,City Centre,Tea,Lemon Tea,1,50,15,UPI
+2210,2026-04-18,City Centre,Desserts,Cheesecake,1,180,80,UPI
+2211,2026-04-18,Station,Snacks,Veg Puff,2,35,15,Cash
+2212,2026-04-18,STATION,Coffee,Cappuccino,1,140,45,UPI
+2213,2026-04-18,Station,Snacks,Veg Puff,2,35,15,UPI
+2214,2026-04-18,Station,Tea,Masala Chai,2,40,12,Cash
+2215,2026-04-18,Station,Tea,Masala Chai,2,40,12,UPI
+2216,2026-04-19,Campus,Coffee,Cold Coffee,1,160,55,UPI
+2217,2026-04-19,Campus,Snacks,Sandwich,2,120,50,UPI
+2218,2026-04-19,Campus,Desserts,Ice Cream,1,80,30,UPI
+2219,2026-04-19,Campus,Coffee,Cold Coffee,1,160,55,Card
+2220,2026-04-19,City Centre,Desserts,Ice Cream,1,80,30,UPI
+2221,2026-04-19,City Centre,Desserts,Ice Cream,2,80,30,Card
+2222,2026-04-19,City Centre,Tea,Lemon Tea,2,50,15,UPI
+2223,2026-04-19,city centre,Coffee,Cold Coffee,1,160,55,UPI
+2224,2026-04-19,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+2225,2026-04-19,City Centre,Desserts,Ice Cream,1,80,30,UPI
+2226,2026-04-19,Station,Coffee,Espresso,1,100,30,UPI
+2227,2026-04-19,Station,Snacks,Veg Puff,2,35,15,Cash
+2228,2026-04-19,Station,Coffee,Cappuccino,1,140,45,Card
+2229,2026-04-19,Station ,Coffee,Cappuccino,1,140,45,UPI
+2230,2026-04-20,Campus,Desserts,Brownie,1,90,35,UPI
+2231,2026-04-20,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2232,2026-04-20,Campus,Snacks,Fries,1,110,40,Cash
+2233,2026-04-20,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2234,2026-04-20,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2235,2026-04-20,CITY CENTRE,Coffee,Cappuccino,2,140,45,UPI
+2236,2026-04-20,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+2237,2026-04-20,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2238,2026-04-20,Station,Tea,Masala Chai,2,40,12,UPI
+2239,2026-04-20,Station,Snacks,Veg Puff,2,35,15,UPI
+2240,2026-04-20,Station,Coffee,Cappuccino,1,140,45,Card
+2241,2026-04-21,Campus,Snacks,Sandwich,1,120,50,Card
+2242,2026-04-21,Campus,Desserts,Ice Cream,3,80,30,Card
+2243,2026-04-21,Campus,Desserts,Ice Cream,1,80,30,Cash
+2244,2026-04-21,Campus,Tea,Masala Chai,2,40,12,UPI
+2245,2026-04-21,Campus,Coffee,Cold Coffee,1,160,55,Cash
+2246,2026-04-21,city centre,Desserts,Brownie,2,90,35,Card
+2247,2026-04-21,City Centre,Desserts,Cheesecake,3,180,80,UPI
+2248,2026-04-21,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2249,2026-04-21,City Centre,Desserts,Cheesecake,1,180,80,Card
+2250,2026-04-21,Station,Snacks,Veg Puff,3,35,15,UPI
+2251,2026-04-21,Station,Tea,Masala Chai,2,40,12,Cash
+2252,2026-04-21,Station ,Tea,Masala Chai,4,40,12,Cash
+2253,2026-04-22,Campus,Desserts,Ice Cream,1,80,30,Card
+2254,2026-04-22,Campus,Coffee,Cold Coffee,1,160,55,UPI
+2255,2026-04-22,Campus,Tea,Masala Chai,1,40,12,UPI
+2256,2026-04-22,City Centre,Snacks,Sandwich,1,120,50,UPI
+2257,2026-04-22,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+2258,2026-04-22,CITY CENTRE,Snacks,Sandwich,2,120,50,UPI
+2259,2026-04-22,City Centre,Coffee,Cold Coffee,2,160,55,UPI
+2260,2026-04-22,Station,Tea,Masala Chai,2,40,12,UPI
+2261,2026-04-22,Station,Coffee,Espresso,2,100,30,Cash
+2262,2026-04-22,Station,Tea,Masala Chai,4,40,12,UPI
+2263,2026-04-22,Station,Snacks,Sandwich,2,120,50,UPI
+2264,2026-04-23,Campus,Coffee,Cold Coffee,1,160,55,Cash
+2265,2026-04-23,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2266,2026-04-23,Campus,Snacks,Sandwich,2,120,50,Card
+2267,2026-04-23,Campus,Snacks,Fries,3,110,40,UPI
+2268,2026-04-23,City Centre,Coffee,Cold Coffee,1,160,55,Cash
+2269,2026-04-23,city centre,Tea,Lemon Tea,2,50,15,UPI
+2270,2026-04-23,Station,Tea,Masala Chai,1,40,12,Cash
+2271,2026-04-23,Station,Coffee,Cappuccino,1,140,45,UPI
+2272,2026-04-23,Station,Tea,Lemon Tea,4,50,15,UPI
+2273,2026-04-23,Station,Coffee,Espresso,3,100,30,Card
+2274,2026-04-23,Station,Snacks,Veg Puff,2,35,15,Card
+2275,2026-04-24,Campus ,Coffee,Cold Coffee,2,160,55,Card
+2276,2026-04-24,Campus,Desserts,Ice Cream,1,80,30,Cash
+2277,2026-04-24,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2278,2026-04-24,Campus,Desserts,Ice Cream,3,80,30,Card
+2279,2026-04-24,Campus,Coffee,Cappuccino,3,140,45,UPI
+2280,2026-04-24,City Centre,Coffee,Cold Coffee,1,160,55,Cash
+2281,2026-04-24,CITY CENTRE,Coffee,Espresso,1,100,30,Cash
+2282,2026-04-24,City Centre,Desserts,Brownie,2,90,35,UPI
+2283,2026-04-24,Station,Snacks,Veg Puff,2,35,15,Cash
+2284,2026-04-24,Station,Snacks,Veg Puff,3,35,15,Cash
+2285,2026-04-24,Station,Tea,Masala Chai,2,40,12,UPI
+2286,2026-04-24,Station,Coffee,Cappuccino,2,140,45,UPI
+2287,2026-04-25,Campus,Tea,Masala Chai,4,40,12,UPI
+2288,2026-04-25,Campus,Coffee,Cappuccino,1,140,45,UPI
+2289,2026-04-25,Campus,Snacks,Fries,3,110,40,Card
+2290,2026-04-25,Campus,Snacks,Fries,3,110,40,UPI
+2291,2026-04-25,Campus,Desserts,Ice Cream,2,80,30,UPI
+2292,2026-04-25,city centre,Desserts,Cheesecake,2,180,80,UPI
+2293,2026-04-25,City Centre,Coffee,Cold Coffee,2,160,55,UPI
+2294,2026-04-25,City Centre,Desserts,Ice Cream,1,80,30,Cash
+2295,2026-04-25,City Centre,Coffee,Cold Coffee,1,160,55,Card
+2296,2026-04-25,City Centre,Coffee,Cappuccino,1,140,45,Card
+2297,2026-04-25,Station,Snacks,Veg Puff,1,35,15,Card
+2297,2026-04-25,Station,Snacks,Veg Puff,1,35,15,Card
+2298,2026-04-25,Station ,Coffee,Espresso,2,100,30,UPI
+2299,2026-04-25,Station,Coffee,Cappuccino,2,140,45,UPI
+2300,2026-04-25,Station,Tea,Masala Chai,2,40,12,UPI
+2301,2026-04-26,Campus,Desserts,Ice Cream,3,80,30,UPI
+2302,2026-04-26,Campus,Coffee,Cold Coffee,1,160,55,Cash
+2303,2026-04-26,Campus,Desserts,Ice Cream,2,80,30,UPI
+2304,2026-04-26,CAMPUS,Coffee,Cold Coffee,2,160,55,UPI
+2305,2026-04-26,City Centre,Desserts,Ice Cream,1,80,30,UPI
+2306,2026-04-26,City Centre,Desserts,Ice Cream,1,80,30,UPI
+2307,2026-04-26,City Centre,Tea,Iced Tea,1,120,35,UPI
+2308,2026-04-26,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+2309,2026-04-26,Station,Tea,Masala Chai,4,40,12,Card
+2310,2026-04-26,Station,Tea,Masala Chai,2,40,12,UPI
+2311,2026-04-26,Station,Tea,Lemon Tea,2,50,15,Cash
+2312,2026-04-26,Station,Coffee,Cappuccino,1,140,45,UPI
+2313,2026-04-27,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2314,2026-04-27,Campus,Coffee,Cold Coffee,3,160,55,UPI
+2315,2026-04-27,campus,Coffee,Cold Coffee,2,160,55,Cash
+2316,2026-04-27,Campus,Snacks,Veg Puff,2,35,15,UPI
+2317,2026-04-27,Campus,Snacks,Sandwich,2,120,50,UPI
+2318,2026-04-27,City Centre,Snacks,Sandwich,3,120,50,Cash
+2319,2026-04-27,City Centre,Desserts,Ice Cream,1,80,30,UPI
+2320,2026-04-27,City Centre,Coffee,Espresso,1,100,30,UPI
+2321,2026-04-27,City Centre ,Tea,Iced Tea,2,120,35,Card
+2322,2026-04-27,Station,Tea,Lemon Tea,3,50,15,UPI
+2323,2026-04-27,Station,Tea,Masala Chai,4,40,12,Cash
+2324,2026-04-27,Station,Snacks,Veg Puff,3,35,15,Card
+2325,2026-04-27,Station,Tea,Lemon Tea,3,50,15,UPI
+2326,2026-04-27,Station,Tea,Masala Chai,3,40,12,Card
+2327,2026-04-28,CAMPUS,Snacks,Fries,2,110,40,UPI
+2328,2026-04-28,Campus,Tea,Masala Chai,2,40,12,Card
+2329,2026-04-28,Campus,Coffee,Cold Coffee,1,160,55,UPI
+2330,2026-04-28,Campus,Coffee,Cold Coffee,1,160,55,Card
+2331,2026-04-28,City Centre,Desserts,Cheesecake,1,180,80,UPI
+2332,2026-04-28,City Centre,Coffee,Cappuccino,2,140,45,UPI
+2333,2026-04-28,City Centre,Desserts,Cheesecake,2,180,80,UPI
+2334,2026-04-28,Station,Snacks,Veg Puff,3,35,15,UPI
+2335,2026-04-28,Station,Coffee,Espresso,1,100,30,UPI
+2336,2026-04-28,Station,Snacks,Veg Puff,1,35,15,Cash
+2337,2026-04-29,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2338,2026-04-29,campus,Coffee,Cold Coffee,1,160,55,UPI
+2339,2026-04-29,Campus,Desserts,Ice Cream,1,80,30,UPI
+2340,2026-04-29,Campus,Desserts,Ice Cream,1,80,30,UPI
+2341,2026-04-29,Campus,Coffee,Cold Coffee,1,160,55,Cash
+2342,2026-04-29,City Centre,Coffee,Cappuccino,1,140,45,Card
+2343,2026-04-29,City Centre,Coffee,Cold Coffee,3,160,55,UPI
+2344,2026-04-29,City Centre ,Tea,Iced Tea,2,120,35,Cash
+2345,2026-04-29,Station,Coffee,Espresso,1,100,30,UPI
+2346,2026-04-29,Station,Tea,Masala Chai,2,40,12,Card
+2347,2026-04-29,Station,Coffee,Cappuccino,2,140,45,Cash
+2348,2026-04-29,Station,Tea,Masala Chai,2,40,12,UPI
+2349,2026-04-30,Campus,Coffee,Cold Coffee,1,160,55,Cash
+2350,2026-04-30,CAMPUS,Desserts,Ice Cream,1,80,30,Card
+2351,2026-04-30,Campus,Coffee,Cold Coffee,3,160,55,Cash
+2352,2026-04-30,City Centre,Desserts,Ice Cream,1,80,30,UPI
+2353,2026-04-30,City Centre,Tea,Iced Tea,3,120,35,Cash
+2354,2026-04-30,Station,Tea,Masala Chai,2,40,12,UPI
+2355,2026-04-30,Station,Snacks,Veg Puff,1,35,15,Card
+2356,2026-04-30,Station,Snacks,Veg Puff,2,35,15,UPI
+2357,2026-04-30,Station,Tea,Masala Chai,2,40,12,Card
+2358,2026-04-30,Station,Tea,Masala Chai,2,40,12,UPI
+2359,2026-05-01,Campus,Coffee,Cold Coffee,2,160,55,Card
+2360,2026-05-01,Campus,Coffee,Cold Coffee,1,160,55,UPI
+2361,2026-05-01,city centre,Snacks,Sandwich,2,120,50,UPI
+2362,2026-05-01,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2363,2026-05-01,Station,Snacks,Veg Puff,2,35,15,UPI
+2364,2026-05-01,Station,Snacks,Sandwich,2,120,50,UPI
+2365,2026-05-01,Station,Snacks,Veg Puff,2,35,15,UPI
+2366,2026-05-01,Station,Coffee,Cappuccino,1,140,45,Cash
+2367,2026-05-01,Station ,Tea,Masala Chai,2,40,12,UPI
+,,,,,,,,
+2368,2026-05-02,Campus,Snacks,Fries,2,110,40,UPI
+2369,2026-05-02,Campus,Tea,Masala Chai,1,40,12,UPI
+2370,2026-05-02,City Centre,Desserts,Brownie,3,90,35,UPI
+2371,2026-05-02,City Centre,Tea,Iced Tea,3,120,35,Card
+2372,2026-05-02,City Centre,Desserts,Cheesecake,1,180,80,UPI
+2373,2026-05-02,CITY CENTRE,Coffee,Cappuccino,1,140,45,Card
+2374,2026-05-02,City Centre,Tea,Iced Tea,1,120,35,Cash
+2375,2026-05-02,Station,Snacks,Sandwich,2,120,50,UPI
+2376,2026-05-02,Station,Tea,Masala Chai,2,40,12,UPI
+2377,2026-05-02,Station,Snacks,Veg Puff,2,35,15,UPI
+2378,2026-05-02,Station,Coffee,Cappuccino,3,140,45,UPI
+2379,2026-05-03,Campus,Coffee,Cold Coffee,1,160,55,Card
+2380,2026-05-03,City Centre,Tea,Iced Tea,1,120,35,Cash
+2381,2026-05-03,City Centre,Coffee,Cappuccino,1,140,45,Card
+2382,2026-05-03,City Centre,Desserts,Cheesecake,3,180,80,UPI
+2383,2026-05-03,City Centre,Coffee,Cold Coffee,1,160,55,Card
+2384,2026-05-03,station,Tea,Masala Chai,2,40,12,UPI
+2385,2026-05-03,Station,Coffee,Espresso,1,100,30,Cash
+2386,2026-05-03,Station,Snacks,Veg Puff,1,35,15,UPI
+2387,2026-05-04,Campus,Coffee,Cappuccino,1,140,45,Card
+2388,2026-05-04,City Centre,Snacks,Sandwich,2,120,50,UPI
+2389,2026-05-04,City Centre,Tea,Iced Tea,2,120,35,Cash
+2390,2026-05-04,Station ,Coffee,Cappuccino,1,140,45,UPI
+2391,2026-05-04,Station,Tea,Masala Chai,3,40,12,UPI
+2392,2026-05-04,Station,Coffee,Cappuccino,1,140,45,Cash
+2393,2026-05-04,Station,Tea,Masala Chai,1,40,12,Cash
+2394,2026-05-04,Station,Snacks,Veg Puff,1,35,15,UPI
+2395,2026-05-05,Campus,Tea,Masala Chai,2,40,12,UPI
+2396,2026-05-05,CITY CENTRE,Snacks,Sandwich,1,120,50,UPI
+2397,2026-05-05,City Centre,Tea,Iced Tea,2,120,35,UPI
+2398,2026-05-05,Station,Snacks,Sandwich,1,120,50,UPI
+2399,2026-05-05,Station,Tea,Masala Chai,2,40,12,UPI
+2400,2026-05-05,Station,Snacks,Sandwich,2,120,50,Card
+2401,2026-05-05,Station,Tea,Masala Chai,4,40,12,UPI
+2402,2026-05-06,City Centre,Tea,Lemon Tea,3,50,15,UPI
+2403,2026-05-06,City Centre,Coffee,Cappuccino,1,140,45,Cash
+2404,2026-05-06,City Centre,Desserts,Ice Cream,1,80,30,Card
+2405,2026-05-06,City Centre,Desserts,Cheesecake,2,180,80,Cash
+2406,2026-05-06,Station,Tea,Masala Chai,2,40,12,UPI
+2407,2026-05-06,station,Tea,Lemon Tea,2,50,15,UPI
+2408,2026-05-06,Station,Tea,Lemon Tea,1,50,15,Card
+2409,2026-05-06,Station,Tea,Masala Chai,2,40,12,UPI
+2410,2026-05-07,City Centre,Desserts,Brownie,1,90,35,UPI
+2411,2026-05-07,City Centre,Desserts,Ice Cream,1,80,30,Cash
+2412,2026-05-07,Station,Tea,Masala Chai,2,40,12,Card
+2413,2026-05-07,Station ,Tea,Masala Chai,2,40,12,Cash
+2414,2026-05-07,Station,Snacks,Veg Puff,1,35,15,Cash
+2415,2026-05-07,Station,Tea,Masala Chai,2,40,12,UPI
+2416,2026-05-07,Station,Tea,Masala Chai,3,40,12,Cash
+2417,2026-05-08,City Centre,Desserts,Brownie,3,90,35,Cash
+2418,2026-05-08,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+2419,2026-05-08,STATION,Tea,Masala Chai,1,40,12,Card
+2420,2026-05-08,Station,Coffee,Cappuccino,3,140,45,Cash
+2421,2026-05-08,Station,Tea,Masala Chai,2,40,12,UPI
+2422,2026-05-09,City Centre,Coffee,Cold Coffee,1,160,55,Card
+2423,2026-05-09,City Centre,Tea,Lemon Tea,4,50,15,Cash
+2424,2026-05-09,City Centre,Desserts,Cheesecake,1,180,80,Cash
+2425,2026-05-09,City Centre,Desserts,Cheesecake,1,180,80,Cash
+2426,2026-05-09,Station,Tea,Masala Chai,2,40,12,Cash
+2427,2026-05-09,Station,Coffee,Cappuccino,2,140,45,UPI
+2428,2026-05-09,Station,Tea,Masala Chai,1,40,12,Cash
+2429,2026-05-10,Campus,Snacks,Fries,1,110,40,UPI
+2430,2026-05-10,city centre,Snacks,Sandwich,1,120,50,UPI
+2431,2026-05-10,City Centre,Coffee,Cappuccino,2,140,45,Cash
+2432,2026-05-10,City Centre,Snacks,Sandwich,1,120,50,UPI
+2433,2026-05-10,City Centre,Coffee,Cold Coffee,2,160,55,UPI
+2434,2026-05-10,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2435,2026-05-10,City Centre,Coffee,Cold Coffee,3,160,55,UPI
+2436,2026-05-10,Station ,Coffee,Cappuccino,1,140,45,UPI
+2437,2026-05-10,Station,Tea,Masala Chai,2,40,12,UPI
+2438,2026-05-10,Station,Coffee,Espresso,1,100,30,UPI
+2439,2026-05-11,City Centre,Coffee,Cappuccino,2,140,45,Cash
+2440,2026-05-11,City Centre,Coffee,Espresso,1,100,30,Cash
+2441,2026-05-11,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2442,2026-05-11,STATION,Coffee,Cappuccino,2,140,45,UPI
+2443,2026-05-11,Station,Coffee,Espresso,3,100,30,UPI
+2444,2026-05-11,Station,Snacks,Veg Puff,2,35,15,Card
+2445,2026-05-11,Station,Coffee,Espresso,3,100,30,Card
+2446,2026-05-12,City Centre,Tea,Iced Tea,1,120,35,Card
+2447,2026-05-12,City Centre,Desserts,Ice Cream,1,80,30,Card
+2448,2026-05-12,City Centre,Tea,Lemon Tea,4,50,15,UPI
+2449,2026-05-12,Station,Snacks,Veg Puff,4,35,15,UPI
+2450,2026-05-12,Station,Tea,Masala Chai,2,40,12,UPI
+2451,2026-05-12,Station,Tea,Masala Chai,2,40,12,Cash
+2452,2026-05-12,Station,Snacks,Veg Puff,4,35,15,UPI
+2453,2026-05-12,station,Snacks,Veg Puff,4,35,15,UPI
+2454,2026-05-13,Campus,Snacks,Sandwich,3,120,50,UPI
+2454,2026-05-13,Campus,Snacks,Sandwich,3,120,50,UPI
+2455,2026-05-13,City Centre,Tea,Lemon Tea,1,50,15,UPI
+2456,2026-05-13,City Centre,Coffee,Espresso,3,100,30,Cash
+2457,2026-05-13,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+2458,2026-05-13,Station,Snacks,Veg Puff,4,35,15,UPI
+2459,2026-05-13,Station ,Tea,Masala Chai,3,40,12,Card
+2460,2026-05-13,Station,Tea,Lemon Tea,4,50,15,UPI
+2461,2026-05-13,Station,Snacks,Veg Puff,2,35,15,UPI
+2462,2026-05-14,Campus,Tea,Masala Chai,1,40,12,UPI
+2463,2026-05-14,Campus,Snacks,Sandwich,2,120,50,Cash
+2464,2026-05-14,City Centre,Tea,Iced Tea,1,120,35,UPI
+2465,2026-05-14,CITY CENTRE,Coffee,Cold Coffee,1,160,55,Card
+2466,2026-05-14,Station,Coffee,Espresso,2,100,30,UPI
+2467,2026-05-14,Station,Tea,Masala Chai,2,40,12,UPI
+2468,2026-05-14,Station,Tea,Lemon Tea,2,50,15,Card
+2469,2026-05-14,Station,Tea,Masala Chai,2,40,12,UPI
+2470,2026-05-15,Campus,Snacks,Fries,1,110,40,UPI
+2471,2026-05-15,City Centre,Tea,Lemon Tea,2,50,15,Card
+2472,2026-05-15,City Centre,Coffee,Espresso,2,100,30,Cash
+2473,2026-05-15,City Centre,Snacks,Sandwich,1,120,50,Card
+2474,2026-05-15,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+2475,2026-05-15,Station,Tea,Masala Chai,2,40,12,Card
+2476,2026-05-15,station,Snacks,Veg Puff,2,35,15,UPI
+2477,2026-05-15,Station,Coffee,Espresso,1,100,30,Cash
+2478,2026-05-16,Campus,Desserts,Ice Cream,3,80,30,Card
+2479,2026-05-16,Campus,Snacks,Fries,1,110,40,Card
+2480,2026-05-16,City Centre,Coffee,Cold Coffee,2,160,55,UPI
+2481,2026-05-16,City Centre,Tea,Iced Tea,1,120,35,UPI
+2482,2026-05-16,City Centre ,Desserts,Ice Cream,1,80,30,Card
+2483,2026-05-16,City Centre,Coffee,Cold Coffee,3,160,55,UPI
+2484,2026-05-16,Station,Snacks,Veg Puff,3,35,15,UPI
+2485,2026-05-16,Station,Snacks,Sandwich,1,120,50,UPI
+2486,2026-05-16,Station,Coffee,Espresso,1,100,30,Cash
+2487,2026-05-16,Station,Tea,Lemon Tea,3,50,15,UPI
+2488,2026-05-16,STATION,Coffee,Cappuccino,2,140,45,UPI
+2489,2026-05-17,Campus,Coffee,Cold Coffee,3,160,55,Card
+2490,2026-05-17,Campus,Coffee,Cold Coffee,1,160,55,Card
+2491,2026-05-17,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2492,2026-05-17,City Centre,Snacks,Sandwich,2,120,50,Cash
+2493,2026-05-17,City Centre,Coffee,Cold Coffee,1,160,55,Card
+2494,2026-05-17,City Centre,Snacks,Sandwich,3,120,50,Cash
+2495,2026-05-17,Station,Tea,Masala Chai,2,40,12,UPI
+2496,2026-05-17,Station,Coffee,Cappuccino,2,140,45,UPI
+2497,2026-05-17,Station,Tea,Lemon Tea,4,50,15,Card
+2498,2026-05-17,Station,Coffee,Espresso,1,100,30,Card
+2499,2026-05-17,station,Snacks,Veg Puff,2,35,15,UPI
+2500,2026-05-18,Campus,Snacks,Fries,2,110,40,Card
+2501,2026-05-18,City Centre,Tea,Iced Tea,1,120,35,UPI
+2502,2026-05-18,City Centre,Snacks,Sandwich,2,120,50,UPI
+2503,2026-05-18,Station,Tea,Masala Chai,4,40,12,UPI
+2504,2026-05-18,Station,Coffee,Espresso,1,100,30,UPI
+2505,2026-05-18,Station ,Snacks,Veg Puff,2,35,15,Card
+2506,2026-05-19,Campus,Snacks,Fries,1,110,40,UPI
+2507,2026-05-19,City Centre,Snacks,Sandwich,2,120,50,UPI
+2508,2026-05-19,City Centre,Tea,Iced Tea,2,120,35,UPI
+2509,2026-05-19,City Centre,Coffee,Cold Coffee,1,160,55,Card
+2510,2026-05-19,Station,Tea,Lemon Tea,3,50,15,UPI
+2511,2026-05-19,STATION,Tea,Masala Chai,2,40,12,Cash
+2512,2026-05-19,Station,Snacks,Veg Puff,4,35,15,Card
+2513,2026-05-19,Station,Coffee,Espresso,1,100,30,UPI
+2514,2026-05-20,City Centre,Coffee,Cold Coffee,2,160,55,Card
+2515,2026-05-20,City Centre,Tea,Iced Tea,3,120,35,Card
+2516,2026-05-20,Station,Tea,Masala Chai,3,40,12,UPI
+2517,2026-05-20,Station,Snacks,Sandwich,2,120,50,Cash
+2518,2026-05-20,Station,Coffee,Cappuccino,1,140,45,UPI
+2519,2026-05-21,Campus,Coffee,Cold Coffee,1,160,55,UPI
+2520,2026-05-21,City Centre,Desserts,Ice Cream,1,80,30,UPI
+2521,2026-05-21,City Centre,Desserts,Ice Cream,1,80,30,UPI
+2522,2026-05-21,city centre,Coffee,Cappuccino,2,140,45,UPI
+2523,2026-05-21,City Centre,Coffee,Cold Coffee,3,160,55,UPI
+2524,2026-05-21,Station,Tea,Masala Chai,2,40,12,UPI
+2525,2026-05-21,Station,Coffee,Cappuccino,2,140,45,Card
+2526,2026-05-21,Station,Coffee,Cappuccino,3,140,45,UPI
+2527,2026-05-21,Station,Tea,Lemon Tea,3,50,15,Card
+2528,2026-05-22,Campus ,Coffee,Cappuccino,1,140,45,UPI
+2529,2026-05-22,City Centre,Coffee,Cold Coffee,2,160,55,UPI
+2530,2026-05-22,City Centre,Desserts,Cheesecake,1,180,80,UPI
+2531,2026-05-22,City Centre,Coffee,Cappuccino,2,140,45,UPI
+2532,2026-05-22,City Centre,Coffee,Cold Coffee,1,160,55,Cash
+2533,2026-05-22,Station,Tea,Masala Chai,4,40,12,Card
+2534,2026-05-22,STATION,Tea,Lemon Tea,2,50,15,Cash
+2535,2026-05-22,Station,Snacks,Sandwich,1,120,50,UPI
+2536,2026-05-22,Station,Tea,Masala Chai,2,40,12,UPI
+2537,2026-05-22,Station,Snacks,Veg Puff,1,35,15,UPI
+2538,2026-05-23,City Centre,Tea,Lemon Tea,2,50,15,UPI
+2539,2026-05-23,City Centre,Tea,Lemon Tea,4,50,15,UPI
+2540,2026-05-23,City Centre,Coffee,Cappuccino,2,140,45,Cash
+2541,2026-05-23,City Centre,Coffee,Cold Coffee,1,160,55,Cash
+2542,2026-05-23,City Centre,Snacks,Sandwich,1,120,50,UPI
+2543,2026-05-23,City Centre,Desserts,Cheesecake,1,180,80,Cash
+2544,2026-05-23,Station,Tea,Lemon Tea,1,50,15,Cash
+2545,2026-05-23,station,Tea,Masala Chai,1,40,12,UPI
+2546,2026-05-23,Station,Tea,Masala Chai,1,40,12,Card
+2547,2026-05-24,Campus,Snacks,Fries,2,110,40,UPI
+2548,2026-05-24,Campus,Desserts,Ice Cream,1,80,30,Card
+2549,2026-05-24,City Centre,Tea,Iced Tea,2,120,35,UPI
+2550,2026-05-24,City Centre,Coffee,Cappuccino,2,140,45,Card
+2551,2026-05-24,City Centre ,Desserts,Cheesecake,2,180,80,UPI
+2552,2026-05-24,City Centre,Tea,Iced Tea,3,120,35,UPI
+2553,2026-05-24,City Centre,Coffee,Espresso,2,100,30,Cash
+2554,2026-05-24,City Centre,Desserts,Brownie,1,90,35,Cash
+2555,2026-05-24,Station,Tea,Masala Chai,4,40,12,Cash
+2556,2026-05-24,Station,Snacks,Sandwich,1,120,50,UPI
+2557,2026-05-24,STATION,Coffee,Cappuccino,1,140,45,UPI
+2558,2026-05-25,Campus,Snacks,Veg Puff,3,35,15,UPI
+2559,2026-05-25,Campus,Coffee,Cold Coffee,3,160,55,UPI
+2560,2026-05-25,City Centre,Coffee,Cappuccino,2,140,45,UPI
+2561,2026-05-25,City Centre,Tea,Lemon Tea,3,50,15,Cash
+2562,2026-05-25,City Centre,Desserts,Ice Cream,2,80,30,UPI
+2563,2026-05-25,City Centre,Coffee,Cappuccino,1,140,45,Cash
+2564,2026-05-25,Station,Coffee,Espresso,1,100,30,UPI
+2565,2026-05-25,Station,Coffee,Espresso,2,100,30,Cash
+2566,2026-05-25,Station,Tea,Masala Chai,3,40,12,Card
+2567,2026-05-25,Station,Coffee,Espresso,3,100,30,Cash
+2568,2026-05-26,campus,Tea,Masala Chai,2,40,12,Cash
+2569,2026-05-26,City Centre,Desserts,Cheesecake,2,180,80,UPI
+2570,2026-05-26,City Centre,Tea,Iced Tea,1,120,35,UPI
+2571,2026-05-26,Station,Snacks,Veg Puff,1,35,15,Card
+2572,2026-05-26,Station,Coffee,Cappuccino,1,140,45,UPI
+2573,2026-05-26,Station,Coffee,Cappuccino,1,140,45,UPI
+2574,2026-05-26,Station ,Snacks,Veg Puff,2,35,15,UPI
+2575,2026-05-26,Station,Snacks,Sandwich,3,120,50,Cash
+2576,2026-05-27,Campus,Coffee,Cold Coffee,1,160,55,UPI
+2577,2026-05-27,Campus,Tea,Masala Chai,3,40,12,UPI
+2578,2026-05-27,City Centre,Tea,Iced Tea,1,120,35,Cash
+,,,,,,,,
+2579,2026-05-27,City Centre,Desserts,Ice Cream,3,80,30,UPI
+2580,2026-05-27,CITY CENTRE,Desserts,Ice Cream,3,80,30,UPI
+2581,2026-05-27,City Centre,Desserts,Ice Cream,1,80,30,UPI
+2582,2026-05-27,Station,Snacks,Sandwich,1,120,50,UPI
+2583,2026-05-27,Station,Tea,Lemon Tea,1,50,15,Card
+2584,2026-05-27,Station,Coffee,Cappuccino,1,140,45,UPI
+2585,2026-05-28,City Centre,Desserts,Ice Cream,2,80,30,Card
+2586,2026-05-28,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2587,2026-05-28,Station,Tea,Masala Chai,1,40,12,Cash
+2588,2026-05-28,Station,Snacks,Veg Puff,2,35,15,Cash
+2589,2026-05-28,Station,Tea,Lemon Tea,2,50,15,UPI
+2590,2026-05-28,Station,Tea,Masala Chai,1,40,12,UPI
+2591,2026-05-29,campus,Snacks,Veg Puff,4,35,15,Card
+2592,2026-05-29,Campus,Snacks,Sandwich,1,120,50,Card
+2593,2026-05-29,City Centre,Desserts,Cheesecake,1,180,80,UPI
+2594,2026-05-29,City Centre,Snacks,Sandwich,3,120,50,Cash
+2595,2026-05-29,Station,Tea,Lemon Tea,1,50,15,UPI
+2596,2026-05-29,Station,Coffee,Cappuccino,1,140,45,Card
+2597,2026-05-29,Station ,Coffee,Cappuccino,1,140,45,UPI
+2598,2026-05-29,Station,Snacks,Veg Puff,4,35,15,UPI
+2599,2026-05-29,Station,Tea,Lemon Tea,2,50,15,Cash
+2600,2026-05-30,Campus,Coffee,Cold Coffee,2,160,55,UPI
+2601,2026-05-30,Campus,Coffee,Cold Coffee,1,160,55,UPI
+2602,2026-05-30,City Centre,Tea,Lemon Tea,1,50,15,UPI
+2603,2026-05-30,CITY CENTRE,Desserts,Ice Cream,1,80,30,UPI
+2604,2026-05-30,City Centre,Tea,Iced Tea,2,120,35,Cash
+2605,2026-05-30,City Centre,Desserts,Ice Cream,3,80,30,Card
+2606,2026-05-30,City Centre,Coffee,Cappuccino,2,140,45,UPI
+2607,2026-05-30,Station,Tea,Masala Chai,3,40,12,UPI
+2608,2026-05-30,Station,Snacks,Sandwich,3,120,50,Card
+2609,2026-05-30,Station,Snacks,Sandwich,2,120,50,Cash
+2610,2026-05-30,Station,Tea,Masala Chai,1,40,12,Card
+2611,2026-05-31,Campus,Snacks,Sandwich,1,120,50,UPI
+2611,2026-05-31,Campus,Snacks,Sandwich,1,120,50,UPI
+2612,2026-05-31,Campus,Tea,Masala Chai,1,40,12,Card
+2613,2026-05-31,City Centre,Desserts,Brownie,3,90,35,UPI
+2614,2026-05-31,city centre,Desserts,Brownie,1,90,35,UPI
+2615,2026-05-31,City Centre,Coffee,Cappuccino,1,140,45,Card
+2616,2026-05-31,City Centre,Coffee,Cappuccino,2,140,45,UPI
+2617,2026-05-31,City Centre,Desserts,Brownie,3,90,35,UPI
+2618,2026-05-31,City Centre,Tea,Iced Tea,3,120,35,Cash
+2619,2026-05-31,Station,Tea,Masala Chai,1,40,12,UPI
+2620,2026-05-31,Station ,Snacks,Veg Puff,1,35,15,Card
+2621,2026-05-31,Station,Coffee,Cappuccino,1,140,45,UPI
+2622,2026-05-31,Station,Tea,Masala Chai,2,40,12,Cash
+2623,2026-06-01,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+2624,2026-06-01,City Centre,Coffee,Cold Coffee,2,160,55,UPI
+2625,2026-06-01,City Centre,Coffee,Cappuccino,1,140,45,Cash
+2626,2026-06-01,CITY CENTRE,Coffee,Espresso,1,100,30,Cash
+2627,2026-06-01,Station,Snacks,Veg Puff,4,35,15,Cash
+2628,2026-06-01,Station,Coffee,Cappuccino,2,140,45,UPI
+2629,2026-06-01,Station,Snacks,Sandwich,1,120,50,Cash
+2630,2026-06-01,Station,Snacks,Veg Puff,2,35,15,Card
+2631,2026-06-01,Station,Tea,Lemon Tea,1,50,15,Cash
+2632,2026-06-02,Campus,Snacks,Fries,1,110,40,UPI
+2633,2026-06-02,Campus,Snacks,Veg Puff,3,35,15,UPI
+2634,2026-06-02,City Centre,Desserts,Ice Cream,3,80,30,UPI
+2635,2026-06-02,City Centre,Coffee,Espresso,2,100,30,UPI
+2636,2026-06-02,Station,Tea,Masala Chai,4,40,12,Cash
+2637,2026-06-02,station,Tea,Lemon Tea,1,50,15,UPI
+2638,2026-06-02,Station,Snacks,Sandwich,1,120,50,UPI
+2639,2026-06-02,Station,Tea,Masala Chai,2,40,12,UPI
+2640,2026-06-02,Station,Tea,Masala Chai,2,40,12,UPI
+2641,2026-06-03,City Centre,Tea,Iced Tea,2,120,35,UPI
+2642,2026-06-03,City Centre,Tea,Lemon Tea,2,50,15,UPI
+2643,2026-06-03,City Centre ,Coffee,Cappuccino,1,140,45,UPI
+2644,2026-06-03,Station,Coffee,Espresso,3,100,30,Cash
+2645,2026-06-03,Station,Tea,Masala Chai,4,40,12,Card
+2646,2026-06-03,Station,Snacks,Veg Puff,3,35,15,Cash
+2647,2026-06-04,Campus,Desserts,Ice Cream,1,80,30,UPI
+2648,2026-06-04,Campus,Coffee,Cold Coffee,1,160,55,UPI
+2649,2026-06-04,CITY CENTRE,Coffee,Espresso,1,100,30,Card
+2650,2026-06-04,City Centre,Tea,Lemon Tea,1,50,15,UPI
+2651,2026-06-04,City Centre,Tea,Iced Tea,1,120,35,Card
+2652,2026-06-04,City Centre,Desserts,Cheesecake,3,180,80,UPI
+2653,2026-06-04,Station,Coffee,Cappuccino,1,140,45,UPI
+2654,2026-06-04,Station,Tea,Masala Chai,2,40,12,Card
+2655,2026-06-04,Station,Tea,Masala Chai,2,40,12,Card
+2656,2026-06-04,Station,Tea,Masala Chai,3,40,12,Cash
+2657,2026-06-05,Campus,Snacks,Fries,1,110,40,UPI
+2658,2026-06-05,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+2659,2026-06-05,City Centre,Desserts,Cheesecake,2,180,80,UPI
+2660,2026-06-05,city centre,Snacks,Sandwich,1,120,50,UPI
+2661,2026-06-05,Station,Coffee,Cappuccino,1,140,45,Cash
+2662,2026-06-05,Station,Tea,Masala Chai,1,40,12,UPI
+2663,2026-06-05,Station,Tea,Lemon Tea,3,50,15,UPI
+2664,2026-06-05,Station,Tea,Lemon Tea,1,50,15,Cash
+2665,2026-06-06,City Centre,Coffee,Cappuccino,1,140,45,Cash
+2666,2026-06-06,City Centre ,Coffee,Cappuccino,3,140,45,Cash
+2667,2026-06-06,City Centre,Desserts,Cheesecake,2,180,80,Cash
+2668,2026-06-06,City Centre,Desserts,Ice Cream,3,80,30,UPI
+2669,2026-06-06,City Centre,Coffee,Espresso,1,100,30,UPI
+2670,2026-06-06,Station,Coffee,Cappuccino,1,140,45,UPI
+2671,2026-06-06,Station,Tea,Lemon Tea,1,50,15,UPI
+2672,2026-06-06,STATION,Snacks,Veg Puff,3,35,15,Cash
+2673,2026-06-06,Station,Coffee,Espresso,1,100,30,UPI
+2674,2026-06-07,Campus,Snacks,Fries,1,110,40,UPI
+2675,2026-06-07,City Centre,Coffee,Cappuccino,3,140,45,UPI
+2676,2026-06-07,City Centre,Coffee,Espresso,1,100,30,Cash
+2677,2026-06-07,City Centre,Coffee,Espresso,3,100,30,Cash
+2678,2026-06-07,City Centre,Coffee,Cappuccino,3,140,45,UPI
+2679,2026-06-07,Station,Tea,Masala Chai,3,40,12,UPI
+2680,2026-06-07,Station,Tea,Masala Chai,1,40,12,UPI
+2681,2026-06-07,Station,Snacks,Veg Puff,1,35,15,UPI
+2682,2026-06-07,Station,Tea,Lemon Tea,1,50,15,UPI
+2683,2026-06-07,station,Snacks,Veg Puff,1,35,15,Card
+2684,2026-06-08,Campus,Snacks,Veg Puff,2,35,15,Card
+2685,2026-06-08,Campus,Coffee,Cold Coffee,1,160,55,UPI
+2686,2026-06-08,City Centre,Snacks,Sandwich,2,120,50,UPI
+2687,2026-06-08,City Centre,Desserts,Brownie,3,90,35,UPI
+2688,2026-06-08,City Centre,Desserts,Brownie,1,90,35,UPI
+2689,2026-06-08,Station ,Tea,Masala Chai,3,40,12,UPI
+2690,2026-06-08,Station,Tea,Masala Chai,2,40,12,UPI
+2691,2026-06-08,Station,Coffee,Espresso,1,100,30,UPI
+2692,2026-06-09,Campus,Coffee,Cold Coffee,1,160,55,UPI
+2693,2026-06-09,Campus,Coffee,Cold Coffee,1,160,55,Cash
+2694,2026-06-09,City Centre,Coffee,Espresso,1,100,30,UPI
+2695,2026-06-09,CITY CENTRE,Coffee,Cappuccino,1,140,45,Card
+2696,2026-06-09,City Centre,Coffee,Cappuccino,1,140,45,Card
+2697,2026-06-09,Station,Coffee,Espresso,1,100,30,Cash
+2698,2026-06-09,Station,Snacks,Veg Puff,2,35,15,UPI
+2699,2026-06-09,Station,Tea,Masala Chai,2,40,12,UPI
+2700,2026-06-09,Station,Tea,Masala Chai,2,40,12,UPI
+2701,2026-06-10,Campus,Snacks,Veg Puff,2,35,15,UPI
+2702,2026-06-10,City Centre,Tea,Lemon Tea,2,50,15,UPI
+2703,2026-06-10,City Centre,Snacks,Sandwich,1,120,50,Cash
+2704,2026-06-10,City Centre,Coffee,Espresso,1,100,30,UPI
+2705,2026-06-10,Station,Tea,Masala Chai,3,40,12,UPI
+2706,2026-06-10,station,Tea,Masala Chai,2,40,12,UPI
+2707,2026-06-10,Station,Coffee,Cappuccino,2,140,45,UPI
+2708,2026-06-11,City Centre,Desserts,Brownie,1,90,35,UPI
+2709,2026-06-11,City Centre,Coffee,Cappuccino,1,140,45,Card
+2710,2026-06-11,City Centre,Snacks,Sandwich,1,120,50,UPI
+2711,2026-06-11,City Centre,Coffee,Cappuccino,2,140,45,Card
+2712,2026-06-11,Station ,Tea,Masala Chai,1,40,12,Card
+2713,2026-06-11,Station,Snacks,Veg Puff,3,35,15,UPI
+2714,2026-06-11,Station,Tea,Lemon Tea,1,50,15,Card
+2715,2026-06-11,Station,Snacks,Veg Puff,2,35,15,UPI
+2716,2026-06-12,Campus,Tea,Masala Chai,1,40,12,UPI
+2717,2026-06-12,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2718,2026-06-12,CITY CENTRE,Desserts,Brownie,2,90,35,UPI
+2719,2026-06-12,Station,Snacks,Veg Puff,1,35,15,UPI
+2720,2026-06-12,Station,Snacks,Veg Puff,2,35,15,Card
+2721,2026-06-12,Station,Snacks,Sandwich,1,120,50,Cash
+2722,2026-06-12,Station,Snacks,Veg Puff,3,35,15,UPI
+2723,2026-06-13,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+2724,2026-06-13,City Centre,Coffee,Cold Coffee,1,160,55,Cash
+2725,2026-06-13,City Centre,Snacks,Sandwich,1,120,50,UPI
+2726,2026-06-13,City Centre,Coffee,Cappuccino,2,140,45,UPI
+2727,2026-06-13,City Centre,Desserts,Brownie,2,90,35,UPI
+2728,2026-06-13,Station,Coffee,Cappuccino,2,140,45,UPI
+2729,2026-06-13,station,Tea,Masala Chai,2,40,12,UPI
+2730,2026-06-13,Station,Coffee,Espresso,1,100,30,UPI
+2731,2026-06-14,City Centre,Desserts,Brownie,2,90,35,UPI
+2732,2026-06-14,City Centre,Coffee,Cappuccino,2,140,45,UPI
+2733,2026-06-14,City Centre,Coffee,Espresso,3,100,30,Cash
+2734,2026-06-14,City Centre,Coffee,Cappuccino,3,140,45,Card
+2735,2026-06-14,City Centre ,Coffee,Espresso,3,100,30,UPI
+2736,2026-06-14,City Centre,Coffee,Cold Coffee,3,160,55,UPI
+2737,2026-06-14,Station,Coffee,Espresso,2,100,30,UPI
+2738,2026-06-14,Station,Coffee,Espresso,1,100,30,UPI
+2739,2026-06-14,Station,Tea,Lemon Tea,2,50,15,UPI
+2740,2026-06-14,Station,Tea,Lemon Tea,2,50,15,UPI
+2741,2026-06-15,CITY CENTRE,Desserts,Brownie,3,90,35,UPI
+2742,2026-06-15,City Centre,Desserts,Brownie,1,90,35,UPI
+2743,2026-06-15,City Centre,Desserts,Cheesecake,2,180,80,UPI
+2744,2026-06-15,City Centre,Desserts,Cheesecake,1,180,80,UPI
+2745,2026-06-15,Station,Tea,Masala Chai,1,40,12,Card
+2746,2026-06-15,Station,Tea,Masala Chai,2,40,12,UPI
+2747,2026-06-15,Station,Tea,Lemon Tea,3,50,15,UPI
+2748,2026-06-15,Station,Tea,Masala Chai,3,40,12,UPI
+2749,2026-06-15,Station,Snacks,Veg Puff,3,35,15,UPI
+2750,2026-06-16,Campus,Snacks,Fries,1,110,40,Card
+2751,2026-06-16,Campus,Snacks,Fries,1,110,40,Card
+2752,2026-06-16,city centre,Desserts,Cheesecake,1,180,80,UPI
+2753,2026-06-16,City Centre,Snacks,Sandwich,1,120,50,UPI
+2754,2026-06-16,City Centre,Snacks,Sandwich,3,120,50,UPI
+2755,2026-06-16,Station,Tea,Lemon Tea,2,50,15,UPI
+2756,2026-06-16,Station,Tea,Masala Chai,2,40,12,Cash
+2757,2026-06-16,Station,Coffee,Cappuccino,1,140,45,Cash
+2758,2026-06-16,Station ,Snacks,Veg Puff,3,35,15,Cash
+2759,2026-06-16,Station,Snacks,Veg Puff,3,35,15,UPI
+2760,2026-06-17,Campus,Snacks,Fries,2,110,40,UPI
+2761,2026-06-17,City Centre,Snacks,Sandwich,1,120,50,UPI
+2762,2026-06-17,City Centre,Coffee,Cold Coffee,1,160,55,Cash
+2763,2026-06-17,City Centre,Snacks,Sandwich,1,120,50,UPI
+2764,2026-06-17,STATION,Tea,Lemon Tea,2,50,15,UPI
+2765,2026-06-17,Station,Snacks,Veg Puff,3,35,15,Card
+2766,2026-06-17,Station,Tea,Masala Chai,4,40,12,UPI
+2767,2026-06-18,City Centre,Desserts,Cheesecake,3,180,80,Card
+2768,2026-06-18,City Centre,Coffee,Cappuccino,1,140,45,Card
+2768,2026-06-18,City Centre,Coffee,Cappuccino,1,140,45,Card
+2769,2026-06-18,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2770,2026-06-18,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2771,2026-06-18,Station,Tea,Lemon Tea,1,50,15,Cash
+2772,2026-06-18,Station,Tea,Lemon Tea,2,50,15,Cash
+2773,2026-06-18,Station,Snacks,Veg Puff,1,35,15,Card
+2774,2026-06-19,City Centre,Coffee,Espresso,2,100,30,Cash
+2775,2026-06-19,city centre,Coffee,Espresso,1,100,30,Cash
+2776,2026-06-19,City Centre,Coffee,Cold Coffee,1,160,55,Card
+2777,2026-06-19,Station,Snacks,Veg Puff,2,35,15,Cash
+2778,2026-06-19,Station,Tea,Lemon Tea,2,50,15,UPI
+2779,2026-06-19,Station,Coffee,Espresso,1,100,30,Card
+2780,2026-06-20,Campus,Snacks,Veg Puff,2,35,15,UPI
+2781,2026-06-20,City Centre ,Desserts,Ice Cream,1,80,30,Cash
+2782,2026-06-20,City Centre,Coffee,Espresso,2,100,30,UPI
+2783,2026-06-20,City Centre,Coffee,Espresso,1,100,30,UPI
+2784,2026-06-20,City Centre,Desserts,Brownie,2,90,35,UPI
+2785,2026-06-20,City Centre,Coffee,Espresso,3,100,30,UPI
+2786,2026-06-20,City Centre,Desserts,Brownie,1,90,35,UPI
+2787,2026-06-20,STATION,Tea,Masala Chai,2,40,12,Cash
+2788,2026-06-20,Station,Tea,Lemon Tea,3,50,15,UPI
+2789,2026-06-20,Station,Snacks,Sandwich,1,120,50,UPI
+,,,,,,,,
+2790,2026-06-20,Station,Snacks,Sandwich,3,120,50,UPI
+2791,2026-06-21,Campus,Desserts,Ice Cream,2,80,30,UPI
+2792,2026-06-21,City Centre,Desserts,Cheesecake,3,180,80,UPI
+2793,2026-06-21,City Centre,Desserts,Cheesecake,1,180,80,UPI
+2794,2026-06-21,City Centre,Coffee,Cold Coffee,1,160,55,Card
+2795,2026-06-21,City Centre,Tea,Iced Tea,2,120,35,UPI
+2796,2026-06-21,Station,Snacks,Veg Puff,3,35,15,UPI
+2797,2026-06-21,Station,Snacks,Veg Puff,4,35,15,UPI
+2798,2026-06-21,station,Tea,Lemon Tea,3,50,15,UPI
+2799,2026-06-21,Station,Tea,Masala Chai,3,40,12,UPI
+2800,2026-06-22,Campus,Desserts,Ice Cream,1,80,30,Card
+2801,2026-06-22,Campus,Snacks,Fries,1,110,40,UPI
+2802,2026-06-22,City Centre,Coffee,Espresso,1,100,30,UPI
+2803,2026-06-22,City Centre,Desserts,Ice Cream,2,80,30,UPI
+2804,2026-06-22,City Centre ,Snacks,Sandwich,1,120,50,UPI
+2805,2026-06-22,City Centre,Coffee,Cappuccino,1,140,45,Cash
+2806,2026-06-22,Station,Coffee,Espresso,2,100,30,UPI
+2807,2026-06-22,Station,Tea,Masala Chai,1,40,12,Cash
+2808,2026-06-22,Station,Snacks,Veg Puff,3,35,15,Cash
+2809,2026-06-22,Station,Tea,Masala Chai,1,40,12,UPI
+2810,2026-06-23,CITY CENTRE,Coffee,Cappuccino,3,140,45,UPI
+2811,2026-06-23,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2812,2026-06-23,Station,Tea,Masala Chai,2,40,12,UPI
+2813,2026-06-23,Station,Tea,Masala Chai,1,40,12,UPI
+2814,2026-06-23,Station,Tea,Masala Chai,2,40,12,UPI
+2815,2026-06-24,Campus,Snacks,Fries,1,110,40,Cash
+2816,2026-06-24,City Centre,Snacks,Sandwich,1,120,50,Card
+2817,2026-06-24,City Centre,Desserts,Ice Cream,2,80,30,UPI
+2818,2026-06-24,City Centre,Snacks,Sandwich,1,120,50,UPI
+2819,2026-06-24,Station,Tea,Masala Chai,2,40,12,UPI
+2820,2026-06-24,Station,Tea,Masala Chai,4,40,12,UPI
+2821,2026-06-24,station,Snacks,Sandwich,1,120,50,UPI
+2822,2026-06-24,Station,Coffee,Cappuccino,3,140,45,UPI
+2823,2026-06-25,Campus,Snacks,Veg Puff,3,35,15,UPI
+2824,2026-06-25,City Centre,Tea,Iced Tea,2,120,35,UPI
+2825,2026-06-25,City Centre,Tea,Lemon Tea,2,50,15,Card
+2826,2026-06-25,Station,Tea,Masala Chai,1,40,12,UPI
+2827,2026-06-25,Station ,Tea,Masala Chai,1,40,12,Card
+2828,2026-06-25,Station,Tea,Masala Chai,1,40,12,Cash
+2829,2026-06-25,Station,Tea,Masala Chai,2,40,12,Card
+2830,2026-06-26,Campus,Snacks,Sandwich,1,120,50,Cash
+2831,2026-06-26,City Centre,Coffee,Espresso,2,100,30,Cash
+2832,2026-06-26,City Centre,Snacks,Sandwich,1,120,50,UPI
+2833,2026-06-26,STATION,Snacks,Veg Puff,2,35,15,UPI
+2834,2026-06-26,Station,Coffee,Espresso,2,100,30,UPI
+2835,2026-06-26,Station,Coffee,Cappuccino,1,140,45,Cash
+2836,2026-06-27,Campus,Snacks,Veg Puff,4,35,15,UPI
+2837,2026-06-27,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2838,2026-06-27,City Centre,Desserts,Ice Cream,1,80,30,UPI
+2839,2026-06-27,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+2840,2026-06-27,City Centre,Coffee,Espresso,3,100,30,Card
+2841,2026-06-27,City Centre,Tea,Iced Tea,1,120,35,UPI
+2842,2026-06-27,City Centre,Desserts,Cheesecake,1,180,80,UPI
+2843,2026-06-27,Station,Tea,Masala Chai,1,40,12,UPI
+2844,2026-06-27,station,Snacks,Veg Puff,2,35,15,UPI
+2845,2026-06-27,Station,Tea,Lemon Tea,2,50,15,Cash
+2846,2026-06-28,Campus,Snacks,Fries,1,110,40,Cash
+2847,2026-06-28,Campus,Snacks,Fries,1,110,40,UPI
+2848,2026-06-28,City Centre,Snacks,Sandwich,2,120,50,UPI
+2849,2026-06-28,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2850,2026-06-28,City Centre ,Desserts,Brownie,1,90,35,UPI
+2851,2026-06-28,City Centre,Snacks,Sandwich,1,120,50,Cash
+2852,2026-06-28,Station,Snacks,Veg Puff,2,35,15,Card
+2853,2026-06-28,Station,Snacks,Veg Puff,2,35,15,UPI
+2854,2026-06-28,Station,Tea,Masala Chai,1,40,12,Cash
+2855,2026-06-28,Station,Tea,Lemon Tea,3,50,15,Card
+2856,2026-06-28,STATION,Tea,Masala Chai,2,40,12,Cash
+2857,2026-06-29,City Centre,Snacks,Sandwich,2,120,50,Card
+2858,2026-06-29,City Centre,Tea,Lemon Tea,2,50,15,Cash
+2859,2026-06-29,City Centre,Desserts,Brownie,3,90,35,UPI
+2860,2026-06-29,Station,Tea,Masala Chai,1,40,12,Card
+2861,2026-06-29,Station,Tea,Masala Chai,2,40,12,UPI
+2862,2026-06-29,Station,Tea,Masala Chai,4,40,12,UPI
+2863,2026-06-29,Station,Tea,Masala Chai,3,40,12,Cash
+2864,2026-06-29,Station,Tea,Masala Chai,2,40,12,UPI
+2865,2026-06-30,Campus,Snacks,Sandwich,1,120,50,Card
+2866,2026-06-30,Campus,Snacks,Veg Puff,1,35,15,UPI
+2867,2026-06-30,city centre,Desserts,Ice Cream,1,80,30,UPI
+2868,2026-06-30,City Centre,Coffee,Cappuccino,1,140,45,UPI
+2869,2026-06-30,City Centre,Coffee,Cold Coffee,1,160,55,UPI
+2870,2026-06-30,Station,Tea,Masala Chai,4,40,12,Cash
+2871,2026-06-30,Station,Tea,Lemon Tea,2,50,15,UPI
+2872,2026-06-30,Station,Tea,Masala Chai,3,40,12,Card
+2873,2026-06-30,Station ,Snacks,Sandwich,1,120,50,UPI

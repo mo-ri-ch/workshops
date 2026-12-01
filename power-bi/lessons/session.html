@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Analytics with Power BI</title>
+<meta name="description" content="A one-hour workshop: what data analytics is, then clean six months of café sales and build an interactive report in Power BI.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Kalam:wght@400&family=Patrick+Hand&display=swap" rel="stylesheet">
+<script>try{if(localStorage.getItem("notebook-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<link rel="stylesheet" href="https://mo-ri-ch.github.io/study-notebook-design/v1/style.css">
+<link rel="stylesheet" href="../assets/pbi.css">
+</head>
+<body data-pen="blue">
+<div class="wrap">
+  <header class="topbar">
+    <a class="home" href="../">← Data Analytics with Power BI</a>
+    <span class="where">Workshop</span>
+  </header>
+
+  <main data-paged>
+    <div class="paged-head">
+      <h1>Data Analytics with Power BI</h1>
+      <div class="progress" aria-label="Workshop parts"></div>
+    </div>
+
+    <!-- ================= Part 1 · What is data analytics? (0:00) ================= -->
+    <section class="part" data-title="What is data analytics?">
+      <h2>What is data analytics?</h2>
+      <p class="say">Corner Café has three outlets: <b>Campus</b>, <b>City Centre</b> and <b>Station</b>. Every sale is saved as one row: the date, the outlet, the item, how many, and the price.</p>
+      <p class="say">Six months of sales is 1,873 rows. Nobody can read that and say which outlet is doing best.</p>
+      <p class="say"><mark>Data analytics</mark> means turning rows like these into answers someone can act on.</p>
+      <div class="activity">
+        <div class="do">The owner asks: "Which outlet sells the most?" Here are the first rows. Can you tell?</div>
+        <div id="intro"></div>
+      </div>
+    </section>
+
+    <section class="part" data-title="Four kinds of questions">
+      <h2>Four kinds of questions</h2>
+      <p class="say">Analytics answers four kinds of questions, each one harder than the last:</p>
+      <div class="kinds">
+        <div><b>What happened?</b> Sales were ₹57,725 in January.</div>
+        <div><b>Why did it happen?</b> Sales fell in May because the students went home.</div>
+        <div><b>What will happen?</b> July will probably be quiet too.</div>
+        <div><b>What should we do?</b> Run a summer offer at Campus.</div>
+      </div>
+      <p class="say">Today you'll answer the first two with Power BI. <button class="doubt" data-peek="<b>Do these have names?</b><br>Yes: descriptive, diagnostic, predictive and prescriptive analytics. The last two often use forecasting or machine learning.">🤔</button></p>
+      <div class="activity">
+        <div class="do">Which kind is each question?</div>
+        <div id="kindsSort"></div>
+      </div>
+    </section>
+
+    <section class="part" data-title="Today's plan">
+      <h2>Today's plan</h2>
+      <p class="say">For the next 50 minutes, watch a real report being built in <b>Power BI Desktop</b>, a free Windows app from Microsoft, using the café's sales.</p>
+      <div class="activity">
+        <div class="do">What you'll see, in order:</div>
+        <ol class="howto">
+          <li><span><b>Load</b> the café's file into Power BI.</span></li>
+          <li><span><b>Clean</b> it, so every sale is counted once and every outlet has one name.</span></li>
+          <li><span><b>Measure</b> it: total sales, profit, and profit %.</span></li>
+          <li><span><b>Show</b> it as a report you can click, then use it to answer the manager's questions.</span></li>
+        </ol>
+      </div>
+      <p class="say">Nothing to install now. Every click is written on these pages, so you can build it yourself later. <button class="doubt" data-peek="<b>Can I use Power BI on a Mac?</b><br>Not the Desktop app: it's Windows only. The website (app.powerbi.com) can build reports in a browser, but it needs a work or school Microsoft account.">🤔</button></p>
+    </section>
+
+    <!-- ================= Part 2 · Meet Power BI (0:10) ================= -->
+    <section class="part" data-title="Meet Power BI">
+      <h2>Meet Power BI</h2>
+      <p class="say">Every report in Power BI is made in the same five steps. Each step has its own place in the app.</p>
+      <div class="activity">
+        <div class="do">Press Next step to walk through them.</div>
+        <div id="flow"></div>
+      </div>
+    </section>
+
+    <section class="part" data-title="Tidy data">
+      <h2>Tidy data</h2>
+      <p class="say">Before you count anything, the rows must be <mark>tidy</mark>: one row for each sale, one kind of thing in each column, and the same thing always written the same way.</p>
+      <p class="say">Real data is rarely tidy. If "Campus" is also written "campus", Power BI counts them as two different outlets.</p>
+      <div class="activity">
+        <div class="do">These rows are from the café's file. Click every problem you can find.</div>
+        <div id="spot"></div>
+      </div>
+    </section>
+
+    <!-- ================= Part 3 · Build a report (0:20) ================= -->
+    <section class="part" data-title="Step 1: Load the data">
+      <h2>Step 1: Load the data</h2>
+      <p class="say">The demo starts with a blank report in Power BI Desktop. First, bring in the café's file.</p>
+      <div class="activity">
+        <div class="do">Watch the demo. These are the clicks:</div>
+        <ol class="howto">
+          <li><span><b>Home → Get data → Text/CSV</b>, and pick <code>corner_cafe_sales.csv</code>.</span></li>
+          <li><span>A preview opens. Check the columns: OrderID, Date, Outlet … Payment.</span></li>
+          <li><span>Press <b>Transform Data</b>, not Load. This opens <mark>Power Query</mark>, the place for cleaning.</span></li>
+        </ol>
+        <div class="quiz vote" data-right="12! Each outlet is written 4 ways: Campus, campus, CAMPUS and &quot;Campus &quot; with a space. To Power BI, those are 12 different outlets.">
+          <div class="q">🗳️ Predict: The café has 3 outlets. How many different outlet names will the Outlet ▾ list show?</div>
+          <div class="options">
+            <button data-why="Power BI doesn&#39;t know &quot;campus&quot; and &quot;Campus&quot; are the same. Each different spelling counts.">3</button>
+            <button data-why="More: there are capitals, small letters and spaces.">6</button>
+            <button data-right>12</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+      </div>
+      <p class="say">Why not Load straight away? The file has the problems you just found. Clean first, then count.</p>
+    </section>
+
+    <section class="part" data-title="Cleaning, step by step">
+      <h2>Cleaning, step by step</h2>
+      <p class="say">Power Query cleans data one step at a time, and writes each step down in a list called <mark>Applied steps</mark>.</p>
+      <p class="say">The list is saved with the report. Next month, you load the new file and Power BI repeats every step for you.</p>
+      <div class="activity">
+        <div class="do">Watch the four cleaning steps on a few rows of the file.</div>
+        <div id="pq"></div>
+      </div>
+    </section>
+
+    <section class="part" data-title="Step 2: Clean it">
+      <h2>Step 2: Clean it in Power Query</h2>
+      <div class="activity">
+        <div class="do">The same steps, now in Power BI. Watch the Applied steps list grow:</div>
+        <ol class="howto">
+          <li><span><b>Home → Remove Rows → Remove Blank Rows.</b></span></li>
+          <li><span>Click the <b>OrderID</b> header, then <b>Home → Remove Rows → Remove Duplicates.</b></span></li>
+          <li><span>Click the <b>Outlet</b> header, then <b>Transform → Format → Trim</b>, and again <b>Format → Capitalize Each Word.</b></span></li>
+          <li><span>Look at the Applied steps list on the right: all four steps are there.</span></li>
+        </ol>
+        <div class="quiz vote" data-right="1,873: 1,894 − 9 − 12. Trim and Capitalize change names, but don&#39;t remove rows.">
+          <div class="q">🗳️ Predict: The file has 1,894 rows. 9 are blank and 12 are repeats. How many are left after cleaning?</div>
+          <div class="options">
+            <button data-why="Removing blank rows and duplicates takes rows away.">1,894</button>
+            <button data-why="That only takes away the 9 blank rows. The 12 repeats go too.">1,885</button>
+            <button data-right>1,873</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+      </div>
+      <p class="say">The check: the small ▾ on the Outlet header now lists just three names: Campus, City Centre, Station. <button class="doubt" data-peek="<b>Why Trim first?</b><br>Trim removes spaces at the start and end, so &quot;Station &quot; becomes &quot;Station&quot;. Capitalize Each Word then makes &quot;campus&quot; and &quot;CAMPUS&quot; into &quot;Campus&quot;.">🤔</button></p>
+    </section>
+
+    <section class="part" data-title="Revenue and profit">
+      <h2>Two new columns: revenue and profit</h2>
+      <p class="say">Each row has the quantity and the price, but not the money. Add it as new columns.</p>
+      <p class="say"><b>Revenue</b> is the money taken: <b class="eqbox">Revenue = Qty × UnitPrice</b><br>2 Cold Coffees at ₹160 → 2 × 160 = ₹320.</p>
+      <p class="say"><b>Profit</b> is what's left after the cost: <b class="eqbox">Profit = Qty × (UnitPrice − UnitCost)</b><br>Each costs ₹55 to make → 2 × (160 − 55) = ₹210.</p>
+      <div class="activity">
+        <div class="do">In the demo, in Power Query:</div>
+        <ol class="howto">
+          <li><span><b>Add Column → Custom Column.</b> Name: <code>Revenue</code>. Formula: <code>[Qty] * [UnitPrice]</code></span></li>
+          <li><span>Again, name <code>Profit</code>: <code>[Qty] * ([UnitPrice] - [UnitCost])</code></span></li>
+          <li><span>On both new headers, click <b>ABC123 → Whole Number</b>. Then <b>Home → Close &amp; Apply.</b></span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="part" data-title="Step 3: Measures">
+      <h2>Step 3: A measure</h2>
+      <p class="say">Now add up the revenue. In Power BI, a sum like this is a <mark>measure</mark>: a small formula, written in a language called <b>DAX</b>.</p>
+      <p class="say"><b class="eqbox">Total Sales = SUM(corner_cafe_sales[Revenue])</b></p>
+      <p class="say">The clever part: a measure adds up <b>only the rows you are looking at</b>. Pick Station, and the same measure gives Station's total.</p>
+      <div class="activity">
+        <div class="do">Pick an outlet, and watch which rows the measure adds up.</div>
+        <div id="measure"></div>
+      </div>
+    </section>
+
+    <section class="part" data-title="Profit %">
+      <h2>Profit %</h2>
+      <p class="say">Is Station good because it sells a lot, or because it keeps more of each rupee? That's <mark>profit %</mark>: profit for every ₹100 of sales.</p>
+      <p class="say">The rule: <b class="eqbox">Profit % = Total Profit ÷ Total Sales</b><br>Profit ₹210 on sales of ₹320 → 210 ÷ 320 = 65.6%.</p>
+      <div class="activity">
+        <div class="do">In the demo: <b>Home → New measure</b>, three times:</div>
+<pre><code>Total Sales = SUM(corner_cafe_sales[Revenue])
+Total Profit = SUM(corner_cafe_sales[Profit])
+Profit % = DIVIDE([Total Profit], [Total Sales])</code></pre>
+        <p class="tip">Then select Profit % and press the <b>%</b> button in <b>Measure tools</b>.</p>
+        <div class="quiz vote" data-right="64.38%: Campus&#39;s own profit ÷ Campus&#39;s own sales. Profit % is a measure too, so it is worked out again for the selected rows.">
+          <div class="q">🗳️ Predict: Profit % for the whole café is 64.75%. If we look at Campus only, what will it show?</div>
+          <div class="options">
+            <button data-why="Profit % is a measure, so it is worked out again for whatever is selected.">Still 64.75%</button>
+            <button data-right>Campus&#39;s own, 64.38%</button>
+            <button data-why="Campus has sales, so DIVIDE has a number to work with.">(Blank)</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+      </div>
+      <p class="say">DIVIDE is like ÷, but gives a blank instead of an error when sales are 0.</p>
+    </section>
+
+    <section class="part" data-nonum data-title="✏️ Practice 1">
+      <h2>✏️ Practice 1</h2>
+      <div class="remember">
+        <p><b>Remember:</b><br>
+        <b class="eqbox">Revenue = Qty × UnitPrice</b><br>
+        <b class="eqbox">Profit = Qty × (UnitPrice − UnitCost)</b><br>
+        <b class="eqbox">Profit % = Total Profit ÷ Total Sales</b><br>
+        A measure adds up only the rows you are looking at.</p>
+      </div>
+      <div class="practice" id="prac1"></div>
+    </section>
+
+    <section class="part" data-title="Pick the right chart">
+      <h2>Pick the right chart</h2>
+      <p class="say">A chart is a picture of one measure, split up by one column. Which picture depends on the question:</p>
+      <div class="kinds">
+        <div><b>Card:</b> one big number. "How much did we sell?"</div>
+        <div><b>Bar chart:</b> compare things. "Which outlet sells most?"</div>
+        <div><b>Line chart:</b> change over time. "Are sales going up?"</div>
+        <div><b>Slicer:</b> not a chart, a filter. "Show only Tea."</div>
+      </div>
+      <div class="activity">
+        <div class="do">Which visual answers each question best?</div>
+        <div id="chartSort"></div>
+      </div>
+    </section>
+
+    <section class="part" data-title="Step 4: Build the report">
+      <h2>Step 4: Build the report</h2>
+      <p class="say">Visuals live in the <b>Visualizations</b> pane. Click one to add it, then drag columns and measures from the <b>Data</b> pane into its boxes.</p>
+      <div class="activity">
+        <div class="do">Watch these go onto the page, one at a time:</div>
+        <ol class="howto">
+          <li><span><b>Card</b> ← Total Sales. Two more cards: Total Profit and Profit %.</span></li>
+          <li><span><b>Clustered bar chart</b>: Outlet → Y-axis, Total Sales → X-axis.</span></li>
+          <li><span><b>Line chart</b>: Date → X-axis, Total Sales → Y-axis. In the X-axis box, remove Year, Quarter and Day (✕), leaving <b>Month</b>.</span></li>
+          <li><span><b>Slicer</b> ← Category.</span></li>
+        </ol>
+        <div class="quiz vote" data-right="A bit more: 311.92K instead of 309.81K. The 12 repeated orders are counted twice. Small enough to miss, which is why checking matters.">
+          <div class="q">🗳️ Predict: If we had skipped Remove Duplicates, what would Total Sales show?</div>
+          <div class="options">
+            <button data-why="The repeated orders would be added up twice.">The same, 309.81K</button>
+            <button data-right>A bit more, 311.92K</button>
+            <button data-why="Repeats add sales; they don&#39;t take any away.">A bit less, 307.70K</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+      </div>
+      <p class="say">The check: Total Sales reads <b>309.81K</b>, which is ₹3,09,810. <button class="doubt" data-peek="<b>What if the total is bigger?</b><br>The duplicates are probably still in. Go back to Power Query (<b>Home → Transform data</b>) and check Remove Duplicates is in the Applied steps.">🤔</button></p>
+    </section>
+
+    <section class="part" data-title="Click to filter">
+      <h2>Click to filter</h2>
+      <p class="say">Now the best part. Click a bar, and every other visual on the page shows only that outlet. The cards, the line chart and even Profit % all change. This is called <mark>cross-filtering</mark>.</p>
+      <p class="say">It works because each visual uses measures, and a measure adds up only the rows that are selected.</p>
+      <div class="activity">
+        <div class="do">Here's the same report. Click a bar, then a category, and watch everything change.</div>
+        <div class="report" id="report1"></div>
+      </div>
+    </section>
+
+    <!-- ================= Part 4 · The manager's questions (0:45) ================= -->
+    <section class="part" data-title="The manager's questions">
+      <h2>The manager's questions</h2>
+      <p class="say">The café's manager sends three questions. A report answers them with clicks, not calculations.</p>
+      <div class="activity">
+        <div class="do">Vote first. Then we click in the report to check.</div>
+        <div id="manager"></div>
+      </div>
+    </section>
+
+    <section class="part" data-title="Why did sales drop?">
+      <h2>Why did sales drop?</h2>
+      <p class="say">The line chart shows a problem: sales fell from ₹60,335 in April to ₹36,395 in June. That's <b>what happened</b>. Now find <b>why</b>.</p>
+      <div class="activity">
+        <div class="do">Click each outlet in turn and watch the line. Which one falls?</div>
+        <div class="report" id="report2"></div>
+        <div class="quiz" data-right="Yes. Campus sales fell from ₹24,445 in April to ₹3,045 in June, while the other two stayed steady. The students went home for the holidays.">
+          <div class="q">Why did the café's sales drop?</div>
+          <div class="options">
+            <button data-why="Click Station: its line stays fairly flat all six months.">Station lost customers</button>
+            <button data-right>Campus emptied out in May and June</button>
+            <button data-why="Click Coffee and then Tea: both fall, so it isn't one category. Try the outlets.">People stopped buying coffee</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="part" data-title="Check yourself">
+      <h2>Check yourself</h2>
+      <div class="activity">
+        <div class="quiz" data-right="Right. Without Trim, &quot;Station &quot; with a space stays a different outlet from &quot;Station&quot;.">
+          <div class="q">After cleaning, the bar chart shows four outlets: Campus, City Centre, Station and "Station ". What went wrong?</div>
+          <div class="options">
+            <button data-why="Removing duplicates deletes repeated rows; it doesn't change how names are written.">Remove Duplicates was skipped</button>
+            <button data-right>Trim was skipped</button>
+            <button data-why="Capitalize Each Word fixes &quot;station&quot; and &quot;STATION&quot;, but not the space at the end.">Capitalize Each Word was skipped</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+        <div class="quiz" data-right="Right. The measure is still SUM of Revenue, but only Tea rows are selected, so it adds up only those.">
+          <div class="q">You pick Tea in the slicer. Total Sales changes from 309.81K to 60.08K. Why?</div>
+          <div class="options">
+            <button data-why="Nothing was deleted: pick All again, and the full total comes back.">The slicer deleted the other rows</button>
+            <button data-right>The measure now adds up only the Tea rows</button>
+            <button data-why="A measure is worked out again every time you click; there is no second measure for Tea.">Power BI made a new measure for Tea</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+        <div class="quiz" data-right="Right. Over time → a line chart.">
+          <div class="q">"Did UPI payments grow month by month?" Which visual?</div>
+          <div class="options">
+            <button data-why="A card shows one number, not a change over months.">A card</button>
+            <button data-right>A line chart, filtered to UPI</button>
+            <button data-why="A slicer filters; it doesn't show the change by itself.">A slicer</button>
+          </div>
+          <div class="feedback"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Part 5 · Share it, and what next (0:55) ================= -->
+    <section class="part" data-title="Share your report">
+      <h2>Share your report</h2>
+      <p class="say">A report is only useful when someone reads it. Three ways to get it out, and one to keep it fresh:</p>
+      <div class="cards">
+        <div class="card"><h3>💾 Save</h3><p><b>File → Save</b> makes a <code>.pbix</code> file: the data, the cleaning steps and the report, together.</p></div>
+        <div class="card"><h3>📄 Export</h3><p><b>File → Export → Export to PDF</b>. Easy to email, but the clicking stops working.</p></div>
+        <div class="card"><h3>🌐 Publish</h3><p><b>Home → Publish</b> puts it on the Power BI website, still clickable. <button class="doubt" data-peek="<b>Can I publish for free?</b><br>Publishing needs a work or school Microsoft account. Sharing it with others usually needs a paid Pro licence.">🤔</button></p></div>
+        <div class="card"><h3>🔁 Refresh</h3><p>Next month, replace the CSV and press <b>Home → Refresh</b>. Every cleaning step runs again.</p></div>
+      </div>
+    </section>
+
+    <section class="part" data-title="Where to go next">
+      <h2>Where to go next</h2>
+      <div class="cards">
+        <div class="card"><h3>More tables</h3><p>Add a second table, like monthly targets, and join it to the sales with a <b>relationship</b> in Model view.</p></div>
+        <div class="card"><h3>More DAX</h3><p>Try <code>CALCULATE</code>, for things like "sales of Tea only", and time measures like "sales this month vs last month".</p></div>
+        <div class="card"><h3>Your own data</h3><p>Your monthly spending, your class marks, a club's event sign-ups. Clean it, measure it, chart it.</p></div>
+        <div class="card"><h3>A certificate</h3><p>Microsoft's free <b>Power BI learning paths</b> on Microsoft Learn lead to the PL-300 Data Analyst exam.</p></div>
+      </div>
+    </section>
+
+    <section class="part" data-title="Questions?">
+      <h2>Questions?</h2>
+      <p class="say">Thanks for joining! Ask anything now.</p>
+      <p class="say">This page stays here after the workshop. Come back to try the activities, and build the report yourself with the clicks on each page.</p>
+      <div class="cards">
+        <div class="card"><h3>The data</h3><p><a data-csv download>Download corner_cafe_sales.csv →</a><br>Install Power BI Desktop (free, Windows) and build the report yourself.</p></div>
+        <div class="card"><h3>Remember</h3><p>Get data → clean in Power Query → measures in DAX → visuals → share. Every report, every time.</p></div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<nav class="pagebar" aria-label="Move between parts">
+  <div class="inner">
+    <button data-page-back>← Previous</button>
+    <span data-page-label></span>
+    <button class="primary" data-page-next>Next →</button>
+  </div>
+</nav>
+
+<script src="../assets/course.js"></script>
+<script src="../assets/data.js"></script>
+<script src="https://mo-ri-ch.github.io/study-notebook-design/v1/common.js"></script>
+<script src="https://mo-ri-ch.github.io/study-notebook-design/v1/pen.js"></script>
+<script src="https://mo-ri-ch.github.io/study-notebook-design/v1/guide.js"></script>
+<script src="../assets/pbi.js"></script>
+</body>
+</html>
